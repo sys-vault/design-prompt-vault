@@ -1,5 +1,53 @@
 [
   {
+    "id": "vault-202611290943-1",
+    "date": "2026-11-29",
+    "title": "Anti-Generic Feature Cards",
+    "category": "UI & Layout",
+    "trend_signal": "AI coding agents frequently output bland, emoji-laden feature cards that lack brand specificity and impact. This generic pattern dilutes message clarity and underperforms in user engagement. Replacing these with contextually rich, benefit-driven visuals and concise, professional copy significantly elevates perceived value and conversion.",
+    "typography_pairing": "Inter Variable + JetBrains Mono",
+    "color_palette": [
+      "#2C3E50",
+      "#ECF0F1",
+      "#3498DB",
+      "#E74C3C"
+    ],
+    "pro_prompt_system": "Design an AI-driven landing page feature section. Avoid emojis and abstract icons. Instead, use subtle gradients and full-bleed, contextual micro-illustrations or abstract data visualizations. Each card needs a concise, benefit-first headline and a single sentence of supportive copy. Ensure a strong visual hierarchy and a clear call-to-action per feature group. Focus on sophisticated, understated elegance.",
+    "is_pro_vault": false
+  },
+  {
+    "id": "vault-202611290943-2",
+    "date": "2026-11-29",
+    "title": "Flawless Glass & Mist Prompts",
+    "category": "AI Prompt Workflow",
+    "trend_signal": "Achieving photorealistic transparent objects, especially glass bottles with accurate caustics and delicate atomized mist in AI video, is a high-demand, complex task. Generic prompts often yield warped geometry, unrealistic refractions, or unnatural mist effects. Precision in optical prompt engineering ensures studio-grade visual fidelity, crucial for luxury product showcases and high-end advertising.",
+    "typography_pairing": "Playfair Display + Source Sans Pro",
+    "color_palette": [
+      "#F8F8F8",
+      "#E0F2F7",
+      "#A7D9EB",
+      "#336699"
+    ],
+    "pro_prompt_system": "Generate a 3D product animation: a pristine, clear glass fragrance flacon with sharp, non-warped edges. The bottle exhibits accurate refractive caustics on a diffuse surface below. A subtle, rim-lit atomized micro-mist emanates from the sprayer, catching light without obscuring bottle details. Maintain realistic light interaction, crisp reflections, and dynamic, volumetric mist that dissolves naturally. Focus on optical precision, minimal distortion, and exquisite material properties for luxury product visualization.",
+    "is_pro_vault": true
+  },
+  {
+    "id": "vault-202611290943-3",
+    "date": "20261129",
+    "title": "High-Conversion Pricing UI",
+    "category": "UI & Layout",
+    "trend_signal": "SaaS pricing pages are critical revenue drivers, and their design directly impacts user plan selection and upgrade rates. Standard AI agent outputs often miss crucial psychological triggers like clear value anchoring, feature comparison clarity, and strategic CTA placement. Optimizing these layouts with data-driven visual hierarchy and persuasive design patterns significantly boosts conversion metrics and revenue per user.",
+    "typography_pairing": "Outfit + DM Sans",
+    "color_palette": [
+      "#1A202C",
+      "#CBD5E0",
+      "#4299E1",
+      "#F6AD55"
+    ],
+    "pro_prompt_system": "Design a responsive SaaS pricing page layout. Include three distinct plans: Basic, Pro, and Enterprise. Emphasize 'Pro' with a subtle highlight. Each plan needs clear, concise feature lists, a prominent price, and a distinct call-to-action button. Incorporate a toggle for monthly/annual billing. Add a 'Frequently Asked Questions' section collapsed by default. Ensure strong visual hierarchy, clear value propositions, and trust signals (e.g., subtle testimonial snippets or client logos below the fold). Focus on frictionless user flow.",
+    "is_pro_vault": true
+  },
+  {
     "id": "vault-202611280940-1",
     "date": "2026-11-28",
     "title": "Smart Feature Grid Layout",
