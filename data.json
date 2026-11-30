@@ -1,5 +1,53 @@
 [
   {
+    "id": "vault-202611301054-1",
+    "date": "2026-11-30",
+    "title": "Anti-Generic AI Layout Breaker",
+    "category": "UI & Layout",
+    "trend_signal": "AI-generated websites often converge on identical layouts, leading to brand indistinguishability. This system introduces asymmetry and a distinct content hierarchy, immediately setting a design apart from common templates.",
+    "typography_pairing": "Inter Semibold + IBM Plex Sans",
+    "color_palette": [
+      "#1A1A2E",
+      "#E94560",
+      "#F7CAC9",
+      "#90B8F8"
+    ],
+    "pro_prompt_system": "Design a website hero section with a 70/30 asymmetric grid. Left: Bold, oversized headline and a single call-to-action button. Right: Abstract, dynamic SVG animation illustrating key benefit. Ensure no pill badges or emoji cards. Use subtle gradient only on button hover.",
+    "is_pro_vault": false
+  },
+  {
+    "id": "vault-202611301054-2",
+    "date": "2026-11-30",
+    "title": "Sagitta-True Arc Motion",
+    "category": "Motion & 3D",
+    "trend_signal": "The disconnect between smooth renders and faceted real-world constructs erodes trust in digital visualization. This workflow prioritizes mathematically precise faceting, ensuring 3D motion accurately reflects buildable geometry and enhances perceived realism.",
+    "typography_pairing": "Monument Extended Regular + Fira Code",
+    "color_palette": [
+      "#2C3E50",
+      "#ECF0F1",
+      "#3498DB",
+      "#E74C3C"
+    ],
+    "pro_prompt_system": "Create a 6-second 3D motion graphic sequence. An architectural element transitions from a perfect arc to a visible faceted structure, revealing the underlying sagitta calculation. Emphasize the controlled, intentional faceting with subtle edge highlights. Use a slow, deliberate camera move to reveal detail. No organic deformation.",
+    "is_pro_vault": true
+  },
+  {
+    "id": "vault-202611301054-3",
+    "date": "2026-11-30",
+    "title": "Distinctive Typographic Fingerprint",
+    "category": "Typography & Brand",
+    "trend_signal": "AI's tendency to suggest common font pairings leads to brand genericism, making differentiation challenging. This system focuses on identifying unique typographic characteristics and pairing them strategically to create an immediately recognizable and hard-to-replicate brand voice.",
+    "typography_pairing": "Outfit Black + Recoleta Light",
+    "color_palette": [
+      "#1A0C2E",
+      "#F0E6EF",
+      "#D4AF37",
+      "#6A5ACD"
+    ],
+    "pro_prompt_system": "Develop a brand typography system for a tech-luxury brand. Display font: Bold, geometric, with unique ligatures. Body font: Elegant serif, high contrast, subtle humanist touches. Ensure the pairing creates an unexpected yet harmonious tension, avoiding common sans-serif/serif defaults. Focus on distinct x-heights and ascender/descender ratios.",
+    "is_pro_vault": true
+  },
+  {
     "id": "vault-202611290943-1",
     "date": "2026-11-29",
     "title": "Anti-Generic Feature Cards",
