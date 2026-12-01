@@ -1,5 +1,53 @@
 [
   {
+    "id": "vault-202612011826-1",
+    "date": "2026-12-01",
+    "title": "Anti-Generic UI: Break the AI Clone",
+    "category": "UI & Layout",
+    "trend_signal": "AI-generated websites are falling into predictable patterns: purple gradients, pill badges, and emoji cards dominate. This system provides a clear blueprint to consciously diverge from these common visual tropes, ensuring brand originality and higher user engagement.",
+    "typography_pairing": "Outfit Display + Inter Mono",
+    "color_palette": [
+      "#2C3E50",
+      "#ECF0F1",
+      "#3498DB",
+      "#E74C3C"
+    ],
+    "pro_prompt_system": "Generate a minimalist, brutalist-inspired website layout for a B2B SaaS platform. Avoid gradients, pill-shaped elements, and emoji icons. Focus on sharp geometric forms, high-contrast typography, and a distinct, non-standard navigation system. Integrate subtle parallax scrolling for depth, emphasizing content hierarchy.",
+    "is_pro_vault": false
+  },
+  {
+    "id": "vault-202612011826-2",
+    "date": "2026-12-01",
+    "title": "Sagitta-True 3D: Precision Gen-Design",
+    "category": "Motion & 3D",
+    "trend_signal": "Rendered curves often translate to faceted reality, leading to costly on-site discrepancies. This system integrates real-world mathematical constraints like Sagitta calculations directly into generative 3D prompts, ensuring designs are not only visually appealing but also structurally accurate and buildable.",
+    "typography_pairing": "Staatliches + Fira Code",
+    "color_palette": [
+      "#1A1A1A",
+      "#FFFFFF",
+      "#6C7A89",
+      "#2ECC71"
+    ],
+    "pro_prompt_system": "Design a parametric architectural facade featuring a continuous, smooth curved surface. Integrate Sagitta calculation principles: for a 10m arc with a 1m sagitta, render using an adaptive tessellation algorithm, ensuring no facet exceeds 50mm. Output a wireframe render emphasizing mathematical precision and construction readiness, suitable for real-world fabrication.",
+    "is_pro_vault": true
+  },
+  {
+    "id": "vault-202612011826-3",
+    "date": "2026-12-01",
+    "title": "Typographic DNA: AI-Powered Distinction",
+    "category": "Typography & Brand",
+    "trend_signal": "The proliferation of AI font identification tools highlights how easily typefaces can be confused or appear identical. This system leverages micro-typographic details and historical context to generate unique, subtly differentiated font pairings that establish strong, distinct brand identities, preventing generic visual noise.",
+    "typography_pairing": "Clash Display + Source Sans Pro",
+    "color_palette": [
+      "#0F1E2E",
+      "#F8F8F8",
+      "#9E5A0B",
+      "#C0C0C0"
+    ],
+    "pro_prompt_system": "Generate a brand typography system for an AI ethics consultancy. The display font should subtly evoke 19th-century scientific diagrams, while the body font must be highly legible with unique character distinctions, preventing optical illusions of similarity. Emphasize distinctive letterforms like 'g', 'a', and 'R' for brand recall, avoiding common geometric sans-serifs.",
+    "is_pro_vault": true
+  },
+  {
     "id": "vault-202611301054-1",
     "date": "2026-11-30",
     "title": "Anti-Generic AI Layout Breaker",
