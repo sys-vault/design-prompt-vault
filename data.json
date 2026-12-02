@@ -1,5 +1,53 @@
 [
   {
+    "id": "vault-202612022341-1",
+    "date": "2026-12-02",
+    "title": "Anti-Generic AI Color & Layout System",
+    "category": "AI Prompt Workflow",
+    "trend_signal": "Standard AI website builders default to repetitive purple gradients and Inter fonts due to training bias. Integrating restricted historical palettes—such as 1933 Japanese color standards—instantly shatters this uniformity and elevates conversions.",
+    "typography_pairing": "Tenor Sans + Plus Jakarta Sans",
+    "color_palette": [
+      "#C25E38",
+      "#4A6B5B",
+      "#D9C5B2",
+      "#2B2B2B"
+    ],
+    "pro_prompt_system": "Design a high-converting meditation app landing page using a strict historical Japanese color palette of rust terracotta, deep pine, and warm putty. Reject standard tech aesthetics: no purple gradients, no generic rounded cards, and no Inter font. Apply sophisticated editorial layout hierarchy, asymmetric whitespace, tactile organic texture overlays, and high-contrast typography that commands immediate visual authority.",
+    "is_pro_vault": false
+  },
+  {
+    "id": "vault-202612022341-2",
+    "date": "2026-12-02",
+    "title": "Roblox Thumbnail High-CTR Composition Matrix",
+    "category": "UI & Layout",
+    "trend_signal": "Top-performing Roblox thumbnails rely on hyper-saturated focal points, extreme subject isolation, and aggressive eye-line framing to dominate crowded feeds. Analyzing hundreds of hits proves that clarity and emotional exaggeration outperform complex background scenes every time.",
+    "typography_pairing": "Fredoka One + Inter Black",
+    "color_palette": [
+      "#FFDD00",
+      "#FF3366",
+      "#00E5FF",
+      "#120428"
+    ],
+    "pro_prompt_system": "Generate a high-CTR gaming thumbnail featuring an exaggerated, expressive character centered against an ultra-vibrant, high-contrast radial background. Employ aggressive focal blur on background elements, electric neon rim lighting, bold spatial depth, and high-saturation primary color grading engineered to instantly capture attention in dense, fast-scrolling discovery grids.",
+    "is_pro_vault": true
+  },
+  {
+    "id": "vault-202612022341-3",
+    "date": "2026-12-02",
+    "title": "Seamless Pixel Morphing & Alpha Edge Shader",
+    "category": "Motion & 3D",
+    "trend_signal": "Advanced browser-based morphing and precise 24px icon alpha handling require exact mathematical edge control to prevent muddy rendering on dark UIs. Mastering pixel-level interpolation creates mesmerizing, infinite loops that captivate users without breaking performance.",
+    "typography_pairing": "Space Grotesk + JetBrains Mono",
+    "color_palette": [
+      "#0F172A",
+      "#38BDF8",
+      "#F43F5E",
+      "#F8FAFC"
+    ],
+    "pro_prompt_system": "Construct a buttery-smooth 60fps motion loop spec for a vector-to-pixel morph sequence. Define explicit keyframes where topological geometry shifts seamlessly from organic planetary shapes to abstract geometric symbols. Ensure pre-multiplied alpha channel preservation for dark-mode toolbars, maintaining crisp anti-aliased edge fidelity and zero color fringing throughout the entire transformation arc.",
+    "is_pro_vault": true
+  },
+  {
     "id": "vault-202612011826-1",
     "date": "2026-12-01",
     "title": "Anti-Generic UI: Break the AI Clone",
