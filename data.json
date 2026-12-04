@@ -1,5 +1,53 @@
 [
   {
+    "id": "vault-202612040245-1",
+    "date": "2026-12-04",
+    "title": "Sub-Pixel SVG Vector Alignment Protocol",
+    "category": "UI & Layout",
+    "trend_signal": "Sub-pixel shifts and integer misalignment ruin 16px icon fidelity, turning crisp bars into muddy antialiased edges. Enforcing strict viewport origins and integer coordinate grids prevents fractional pixel rendering bugs across web and desktop viewports.",
+    "typography_pairing": "Inter Display + JetBrains Mono",
+    "color_palette": [
+      "#0F172A",
+      "#38BDF8",
+      "#F8FAFC",
+      "#64748B"
+    ],
+    "pro_prompt_system": "Design a hyper-crisp, mathematically aligned vector iconography set based on a rigid 24x24 pixel grid. Eliminate all sub-pixel coordinates, fractional path data, and overlapping vector strokes. Ensure sharp 1px orthogonal lines snap perfectly to integer boundaries to guarantee absolute visual clarity upon export.",
+    "is_pro_vault": false
+  },
+  {
+    "id": "vault-202612040245-2",
+    "date": "2026-12-04",
+    "title": "TM-30 Fidelity Color System for Brand Lighting",
+    "category": "Typography & Brand",
+    "trend_signal": "Standard CRI 90 color metrics fail to capture rich material nuances like walnut veneer or deep skin tones, causing physical and digital brand assets to look flat. Upgrading our color workflows to evaluate TM-30 fidelity indexes ensures rich woodgrains and warm tones retain dimensional depth across physical and virtual mediums.",
+    "typography_pairing": "Clash Display + Satoshi",
+    "color_palette": [
+      "#2C1D11",
+      "#8C5830",
+      "#D9C3B0",
+      "#F4F1EA"
+    ],
+    "pro_prompt_system": "Generate a high-fidelity material visualization featuring warm walnut veneer under precise daylight spectrums, optimized for TM-30 color fidelity. Accentuate natural grain depth, rich red undertones, and subtle surface textures without crushing shadow midtones or flattening chromatic saturation.",
+    "is_pro_vault": true
+  },
+  {
+    "id": "vault-202612040245-3",
+    "date": "2026-12-04",
+    "title": "Local SDXL Retro Poster Palette Discipline",
+    "category": "AI Prompt Workflow",
+    "trend_signal": "Building multi-piece print poster collections with local SDXL models requires strict palette discipline and automated vision QA to maintain vintage authenticity. Constraining token weights and color bleed stops modern digital noise from ruining screen-printed analog aesthetics.",
+    "typography_pairing": "Instrument Serif + Space Grotesk",
+    "color_palette": [
+      "#1C1917",
+      "#E05A47",
+      "#E8B931",
+      "#E7E5E4"
+    ],
+    "pro_prompt_system": "A 1970s screen-printed retro poster featuring strict color palette discipline, flat vector blocking, and subtle halftone dot grain. Limited to four distinct ink colors including burnt orange, mustard yellow, and off-white on kraft paper. High contrast, clean composition, vintage graphic design masterpiece, risograph print style, zero modern digital gradients.",
+    "is_pro_vault": true
+  },
+  {
     "id": "vault-202612022341-1",
     "date": "2026-12-02",
     "title": "Anti-Generic AI Color & Layout System",
