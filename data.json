@@ -1,5 +1,53 @@
 [
   {
+    "id": "vault-202612051001-1",
+    "date": "2026-12-05",
+    "title": "Team AI Skill Alignment Framework",
+    "category": "AI Prompt Workflow",
+    "trend_signal": "Individual AI workflows fail to scale when teammates silo their prompt experiments and proprietary hacks. Centralizing individual observations into a shared team toolkit bridges the gap between solo speed and unified output.",
+    "typography_pairing": "Inter Display + JetBrains Mono",
+    "color_palette": [
+      "#0F172A",
+      "#38BDF8",
+      "#F8FAFC",
+      "#64748B"
+    ],
+    "pro_prompt_system": "Act as an expert Design Systems Architect. Synthesize the following individual team AI workflow notes into a cohesive, standardized team prompt library. Categorize inputs by task efficiency, error reduction, and output fidelity, delivering a unified playbook formatted in clean Markdown.",
+    "is_pro_vault": false
+  },
+  {
+    "id": "vault-202612051001-2",
+    "date": "2026-12-05",
+    "title": "Anti-Generic UI Component & Skill Pack",
+    "category": "UI & Layout",
+    "trend_signal": "AI coding agents routinely ship generic, cookie-cutter user interfaces due to a lack of constrained style tokens and context. Injecting open-source UI skill packs and strict linters forces models to generate distinctive, production-ready layouts.",
+    "typography_pairing": "Plus Jakarta Sans + Fira Code",
+    "color_palette": [
+      "#18181B",
+      "#8B5CF6",
+      "#FAFAFA",
+      "#27272A"
+    ],
+    "pro_prompt_system": "Act as a Senior UI/UX Engineer. Generate a React and Tailwind CSS component kit that strictly avoids generic AI aesthetics. Implement deliberate asymmetry, high-contrast micro-interactions, distinct typography scales, and custom token variables. Ensure zero default border-radius or generic shadow styling.",
+    "is_pro_vault": true
+  },
+  {
+    "id": "vault-202612051001-3",
+    "date": "2026-12-05",
+    "title": "Lossless 4K Browser Vision & Zero-Halo Lens Blur",
+    "category": "Motion & 3D",
+    "trend_signal": "Standard browser-based design suites often silently downscale exports or introduce jarring artifacts like halos around masked edges. Engineered zero-halo lens blur scripts preserve raw pixel fidelity and maintain 4K resolution without costly subscriptions.",
+    "typography_pairing": "Syne + Space Mono",
+    "color_palette": [
+      "#09090B",
+      "#10B981",
+      "#FFFFFF",
+      "#71717A"
+    ],
+    "pro_prompt_system": "Act as a Creative Technologist specializing in WebGL and Canvas shaders. Write an optimized browser vision processing script that executes zero-halo lens blurring and lossless 4K masking directly in client-side memory, preventing downscaling and maintaining strict sub-pixel rendering accuracy.",
+    "is_pro_vault": true
+  },
+  {
     "id": "vault-202612040245-1",
     "date": "2026-12-04",
     "title": "Sub-Pixel SVG Vector Alignment Protocol",
