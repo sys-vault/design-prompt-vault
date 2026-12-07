@@ -1,5 +1,53 @@
 [
   {
+    "id": "vault-202612071051-1",
+    "date": "2026-12-07",
+    "title": "Commercial Print Preflight & CMYK Color System",
+    "category": "Typography & Brand",
+    "trend_signal": "Standard web exports from tools like Figma and Canva frequently fail commercial printing due to incorrect pHYs chunks and missing TrimBoxes. This design-to-print token system forces strict CMYK preflight profiles to ensure zero color shift from screen to press.",
+    "typography_pairing": "Syne Bold + Inter Display",
+    "color_palette": [
+      "#0F172A",
+      "#F8FAFC",
+      "#0EA5E9",
+      "#F43F5E"
+    ],
+    "pro_prompt_system": "Generate a high-contrast industrial brand identity asset optimized for offset printing. Specify exact CMYK color profiles, embedded 300 DPI rasterization bounds, 3mm bleed margins, and explicit trim box coordinates. Ensure vector paths are fully closed and free of overlapping open contours for direct RIP cutter compatibility.",
+    "is_pro_vault": false
+  },
+  {
+    "id": "vault-202612071051-2",
+    "date": "2026-12-07",
+    "title": "Retro Brutalist 90s Web Layout Framework",
+    "category": "UI & Layout",
+    "trend_signal": "Nostalgic web design has evolved past cheap gimmicks into sophisticated modern tributes featuring high-performance responsive grids mixed with raw, unpolished 90s UI elements. This high-conversion landing page structure captures developer nostalgia while maintaining cutting-edge interaction metrics.",
+    "typography_pairing": "VT323 + Space Grotesk",
+    "color_palette": [
+      "#000080",
+      "#C0C0C0",
+      "#008080",
+      "#FFFFFF"
+    ],
+    "pro_prompt_system": "Design a high-performance web interface combining 90s aesthetic elements like dense table layouts and pixelated borders with ultra-smooth modern CSS grid responsiveness. Integrate brutalist typography scale, high-contrast monochrome palettes with electric accent highlights, and tactile micro-interactions that trigger nostalgic digital feedback loops.",
+    "is_pro_vault": true
+  },
+  {
+    "id": "vault-202612071051-3",
+    "date": "2026-12-07",
+    "title": "Uncertainty UX & Ambient Audio Visualizer System",
+    "category": "AI Prompt Workflow",
+    "trend_signal": "Designing honest probabilistic interfaces for on-device classifiers requires moving away from deceptive binary certainties toward nuanced, ambient visual feedback. This UX system uses continuous organic waveforms to visually communicate algorithmic confidence without triggering user panic.",
+    "typography_pairing": "JetBrains Mono + Plus Jakarta Sans",
+    "color_palette": [
+      "#09090B",
+      "#27272A",
+      "#10B981",
+      "#6366F1"
+    ],
+    "pro_prompt_system": "Architect an ambient machine-learning interface component that visualizes probabilistic audio classification data. Design organic, fluid waveform motion paths that dynamically scale opacity and turbulence based on confidence scores, clearly distinguishing 'detected' states from 'probable' anomalies using a sophisticated, non-alarmist color grading system.",
+    "is_pro_vault": true
+  },
+  {
     "id": "vault-202612051001-1",
     "date": "2026-12-05",
     "title": "Team AI Skill Alignment Framework",
