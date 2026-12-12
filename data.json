@@ -1,5 +1,53 @@
 [
   {
+    "id": "vault-202612121621-1",
+    "date": "2026-12-12",
+    "title": "Cabinet-Grid LED Scaling & Pixel Mapping System",
+    "category": "Motion & 3D",
+    "trend_signal": "LED display spaces are governed by physical cabinet resolution grids rather than arbitrary 16:9 ratios, demanding modular layouts. Designers must anchor spatial content to structural cabinet counts to prevent hardware clipping and aspect ratio distortion.",
+    "typography_pairing": "Syne Bold + Inter Display",
+    "color_palette": [
+      "#0D0F12",
+      "#1E232B",
+      "#00F0FF",
+      "#FF0055"
+    ],
+    "pro_prompt_system": "Cinematic 3D stage design for a modular LED wall built from exact 8x4 cabinet grids, showcasing abstract real-time motion graphics, volumetric lighting, raytraced reflections, hyper-detailed carbon texture cabinets, 8k resolution, Unreal Engine 5 render style, anamorphic lens flare, deep blacks, vivid neon teal and hot pink accent lighting.",
+    "is_pro_vault": false
+  },
+  {
+    "id": "vault-202612121621-2",
+    "date": "2026-12-12",
+    "title": "Autonomous Multi-Agent UI Design Workflow Framework",
+    "category": "UI & Layout",
+    "trend_signal": "Deploying thousands of autonomous worker agents accelerates rapid template generation but creates a human supervision bottleneck. Retaining a central director node ensures continuous design system alignment, human override capacity, and controlled review gates.",
+    "typography_pairing": "Space Grotesk + JetBrains Mono",
+    "color_palette": [
+      "#111318",
+      "#2B303C",
+      "#10B981",
+      "#F59E0B"
+    ],
+    "pro_prompt_system": "A modern multi-tenant enterprise dashboard wireframe layout featuring dynamic SQL-bound widget components, modular data containers, human-in-the-loop control sliders, clean dark UI theme, high contrast readability, precise padding, professional Figma design system export layout style.",
+    "is_pro_vault": true
+  },
+  {
+    "id": "vault-202612121621-3",
+    "date": "2026-12-12",
+    "title": "Kinetic Word-by-Word Subtitle Motion Engine",
+    "category": "Motion & 3D",
+    "trend_signal": "Drawing from classic 1920s cinema attention techniques, synchronized word-by-word highlighted captions drastically boost short-form mobile video retention. Highlighting active tokens in real time forces visual tracking and maintains high engagement metrics across platforms.",
+    "typography_pairing": "Anton + Roboto Condensed",
+    "color_palette": [
+      "#000000",
+      "#FFFFFF",
+      "#FFE500",
+      "#FF3333"
+    ],
+    "pro_prompt_system": "Kinetic typography design system for short-form mobile video, heavy bold grotesque font, active word highlighted in vibrant safety yellow against high-contrast black background, motion blur transitions, 1080x1920 vertical format, ultra-crisp vector rendering, dynamic pacing.",
+    "is_pro_vault": true
+  },
+  {
     "id": "vault-202612071051-1",
     "date": "2026-12-07",
     "title": "Commercial Print Preflight & CMYK Color System",
