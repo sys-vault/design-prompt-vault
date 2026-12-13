@@ -6,146 +6,146 @@
     <atom:link href="https://sys-vault.github.io/design-prompt-vault/feed.xml" rel="self" type="application/rss+xml" />
     <description>Autonomous daily radar of UI layouts, 60fps motion specs, typography pairings, and AI prompt systems.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 16:21:14 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 15:21:13 +0000</lastBuildDate>
+    <item>
+      <title>[UI &amp; Layout] Accessible Micro-Contrast UI System</title>
+      <link>https://sys-vault.github.io/design-prompt-vault/?id=vault-202612131521-1</link>
+      <guid isPermaLink="false">vault-202612131521-1</guid>
+      <pubDate>Sun, 13 Dec 2026 15:21:00 +0000</pubDate>
+      <description>Light grey text on white mockups constantly fails accessibility audits and drops conversion rates. This system enforces strict WCAG-compliant greys that maintain minimalist aesthetics without sacrificing legibility across 60+ language localization strains. | Fonts: Inter Display + Inter Regular | Palette: #FFFFFF #F4F4F6 #1E1E24 #5A5A66 | Prompt: Design a high-conversion SaaS dashboard interface focused on extreme legibility and localization resilience. Utilize a clean white and off-white surface hierarchy with strict high-contrast neutral-dark typography for text elements. Ensure all component padding dynamically scales for expanded strings in foreign languages, maintaining a pristine, uncrowded layout structure.</description>
+    </item>
+    <item>
+      <title>[Motion &amp; 3D] Lightweight Mesh Gradient Canvas Engine</title>
+      <link>https://sys-vault.github.io/design-prompt-vault/?id=vault-202612131521-2</link>
+      <guid isPermaLink="false">vault-202612131521-2</guid>
+      <pubDate>Sun, 13 Dec 2026 15:20:00 +0000</pubDate>
+      <description>Heavy WebGL mesh gradients cripple page performance on mobile devices. This workflow leverages CSS-native tricks and lightweight rendering to deliver buttery-smooth animated backgrounds under 8 KB. | Palette: #0B0F19 #3B1C58 #1E3A8A #10B981 | Unlock full Typography &amp; Production Prompt Spec in SYS//VAULT ($19).</description>
+    </item>
+    <item>
+      <title>[AI Prompt Workflow] Autonomous Agent Delegation UX Framework</title>
+      <link>https://sys-vault.github.io/design-prompt-vault/?id=vault-202612131521-3</link>
+      <guid isPermaLink="false">vault-202612131521-3</guid>
+      <pubDate>Sun, 13 Dec 2026 15:19:00 +0000</pubDate>
+      <description>Designing for AI agents requires a shift from direct manipulation to delegation and asynchronous notification. This framework structures user control panels for autonomous workflows where transparency and intervention checkpoints are paramount. | Palette: #09090B #27272A #A1A1AA #38BDF8 | Unlock full Typography &amp; Production Prompt Spec in SYS//VAULT ($19).</description>
+    </item>
     <item>
       <title>[Motion &amp; 3D] Cabinet-Grid LED Scaling &amp; Pixel Mapping System</title>
       <link>https://sys-vault.github.io/design-prompt-vault/?id=vault-202612121621-1</link>
       <guid isPermaLink="false">vault-202612121621-1</guid>
-      <pubDate>Sat, 12 Dec 2026 16:21:00 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 16:18:00 +0000</pubDate>
       <description>LED display spaces are governed by physical cabinet resolution grids rather than arbitrary 16:9 ratios, demanding modular layouts. Designers must anchor spatial content to structural cabinet counts to prevent hardware clipping and aspect ratio distortion. | Fonts: Syne Bold + Inter Display | Palette: #0D0F12 #1E232B #00F0FF #FF0055 | Prompt: Cinematic 3D stage design for a modular LED wall built from exact 8x4 cabinet grids, showcasing abstract real-time motion graphics, volumetric lighting, raytraced reflections, hyper-detailed carbon texture cabinets, 8k resolution, Unreal Engine 5 render style, anamorphic lens flare, deep blacks, vivid neon teal and hot pink accent lighting.</description>
     </item>
     <item>
       <title>[UI &amp; Layout] Autonomous Multi-Agent UI Design Workflow Framework</title>
       <link>https://sys-vault.github.io/design-prompt-vault/?id=vault-202612121621-2</link>
       <guid isPermaLink="false">vault-202612121621-2</guid>
-      <pubDate>Sat, 12 Dec 2026 16:20:00 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 16:17:00 +0000</pubDate>
       <description>Deploying thousands of autonomous worker agents accelerates rapid template generation but creates a human supervision bottleneck. Retaining a central director node ensures continuous design system alignment, human override capacity, and controlled review gates. | Palette: #111318 #2B303C #10B981 #F59E0B | Unlock full Typography &amp; Production Prompt Spec in SYS//VAULT ($19).</description>
     </item>
     <item>
       <title>[Motion &amp; 3D] Kinetic Word-by-Word Subtitle Motion Engine</title>
       <link>https://sys-vault.github.io/design-prompt-vault/?id=vault-202612121621-3</link>
       <guid isPermaLink="false">vault-202612121621-3</guid>
-      <pubDate>Sat, 12 Dec 2026 16:19:00 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 16:16:00 +0000</pubDate>
       <description>Drawing from classic 1920s cinema attention techniques, synchronized word-by-word highlighted captions drastically boost short-form mobile video retention. Highlighting active tokens in real time forces visual tracking and maintains high engagement metrics across platforms. | Palette: #000000 #FFFFFF #FFE500 #FF3333 | Unlock full Typography &amp; Production Prompt Spec in SYS//VAULT ($19).</description>
     </item>
     <item>
       <title>[Typography &amp; Brand] Commercial Print Preflight &amp; CMYK Color System</title>
       <link>https://sys-vault.github.io/design-prompt-vault/?id=vault-202612071051-1</link>
       <guid isPermaLink="false">vault-202612071051-1</guid>
-      <pubDate>Mon, 07 Dec 2026 10:48:00 +0000</pubDate>
+      <pubDate>Mon, 07 Dec 2026 10:45:00 +0000</pubDate>
       <description>Standard web exports from tools like Figma and Canva frequently fail commercial printing due to incorrect pHYs chunks and missing TrimBoxes. This design-to-print token system forces strict CMYK preflight profiles to ensure zero color shift from screen to press. | Fonts: Syne Bold + Inter Display | Palette: #0F172A #F8FAFC #0EA5E9 #F43F5E | Prompt: Generate a high-contrast industrial brand identity asset optimized for offset printing. Specify exact CMYK color profiles, embedded 300 DPI rasterization bounds, 3mm bleed margins, and explicit trim box coordinates. Ensure vector paths are fully closed and free of overlapping open contours for direct RIP cutter compatibility.</description>
     </item>
     <item>
       <title>[UI &amp; Layout] Retro Brutalist 90s Web Layout Framework</title>
       <link>https://sys-vault.github.io/design-prompt-vault/?id=vault-202612071051-2</link>
       <guid isPermaLink="false">vault-202612071051-2</guid>
-      <pubDate>Mon, 07 Dec 2026 10:47:00 +0000</pubDate>
+      <pubDate>Mon, 07 Dec 2026 10:44:00 +0000</pubDate>
       <description>Nostalgic web design has evolved past cheap gimmicks into sophisticated modern tributes featuring high-performance responsive grids mixed with raw, unpolished 90s UI elements. This high-conversion landing page structure captures developer nostalgia while maintaining cutting-edge interaction metrics. | Palette: #000080 #C0C0C0 #008080 #FFFFFF | Unlock full Typography &amp; Production Prompt Spec in SYS//VAULT ($19).</description>
     </item>
     <item>
       <title>[AI Prompt Workflow] Uncertainty UX &amp; Ambient Audio Visualizer System</title>
       <link>https://sys-vault.github.io/design-prompt-vault/?id=vault-202612071051-3</link>
       <guid isPermaLink="false">vault-202612071051-3</guid>
-      <pubDate>Mon, 07 Dec 2026 10:46:00 +0000</pubDate>
+      <pubDate>Mon, 07 Dec 2026 10:43:00 +0000</pubDate>
       <description>Designing honest probabilistic interfaces for on-device classifiers requires moving away from deceptive binary certainties toward nuanced, ambient visual feedback. This UX system uses continuous organic waveforms to visually communicate algorithmic confidence without triggering user panic. | Palette: #09090B #27272A #10B981 #6366F1 | Unlock full Typography &amp; Production Prompt Spec in SYS//VAULT ($19).</description>
     </item>
     <item>
       <title>[AI Prompt Workflow] Team AI Skill Alignment Framework</title>
       <link>https://sys-vault.github.io/design-prompt-vault/?id=vault-202612051001-1</link>
       <guid isPermaLink="false">vault-202612051001-1</guid>
-      <pubDate>Sat, 05 Dec 2026 09:55:00 +0000</pubDate>
+      <pubDate>Sat, 05 Dec 2026 09:52:00 +0000</pubDate>
       <description>Individual AI workflows fail to scale when teammates silo their prompt experiments and proprietary hacks. Centralizing individual observations into a shared team toolkit bridges the gap between solo speed and unified output. | Fonts: Inter Display + JetBrains Mono | Palette: #0F172A #38BDF8 #F8FAFC #64748B | Prompt: Act as an expert Design Systems Architect. Synthesize the following individual team AI workflow notes into a cohesive, standardized team prompt library. Categorize inputs by task efficiency, error reduction, and output fidelity, delivering a unified playbook formatted in clean Markdown.</description>
     </item>
     <item>
       <title>[UI &amp; Layout] Anti-Generic UI Component &amp; Skill Pack</title>
       <link>https://sys-vault.github.io/design-prompt-vault/?id=vault-202612051001-2</link>
       <guid isPermaLink="false">vault-202612051001-2</guid>
-      <pubDate>Sat, 05 Dec 2026 09:54:00 +0000</pubDate>
+      <pubDate>Sat, 05 Dec 2026 09:51:00 +0000</pubDate>
       <description>AI coding agents routinely ship generic, cookie-cutter user interfaces due to a lack of constrained style tokens and context. Injecting open-source UI skill packs and strict linters forces models to generate distinctive, production-ready layouts. | Palette: #18181B #8B5CF6 #FAFAFA #27272A | Unlock full Typography &amp; Production Prompt Spec in SYS//VAULT ($19).</description>
     </item>
     <item>
       <title>[Motion &amp; 3D] Lossless 4K Browser Vision &amp; Zero-Halo Lens Blur</title>
       <link>https://sys-vault.github.io/design-prompt-vault/?id=vault-202612051001-3</link>
       <guid isPermaLink="false">vault-202612051001-3</guid>
-      <pubDate>Sat, 05 Dec 2026 09:53:00 +0000</pubDate>
+      <pubDate>Sat, 05 Dec 2026 09:50:00 +0000</pubDate>
       <description>Standard browser-based design suites often silently downscale exports or introduce jarring artifacts like halos around masked edges. Engineered zero-halo lens blur scripts preserve raw pixel fidelity and maintain 4K resolution without costly subscriptions. | Palette: #09090B #10B981 #FFFFFF #71717A | Unlock full Typography &amp; Production Prompt Spec in SYS//VAULT ($19).</description>
     </item>
     <item>
       <title>[UI &amp; Layout] Sub-Pixel SVG Vector Alignment Protocol</title>
       <link>https://sys-vault.github.io/design-prompt-vault/?id=vault-202612040245-1</link>
       <guid isPermaLink="false">vault-202612040245-1</guid>
-      <pubDate>Fri, 04 Dec 2026 02:36:00 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 02:33:00 +0000</pubDate>
       <description>Sub-pixel shifts and integer misalignment ruin 16px icon fidelity, turning crisp bars into muddy antialiased edges. Enforcing strict viewport origins and integer coordinate grids prevents fractional pixel rendering bugs across web and desktop viewports. | Fonts: Inter Display + JetBrains Mono | Palette: #0F172A #38BDF8 #F8FAFC #64748B | Prompt: Design a hyper-crisp, mathematically aligned vector iconography set based on a rigid 24x24 pixel grid. Eliminate all sub-pixel coordinates, fractional path data, and overlapping vector strokes. Ensure sharp 1px orthogonal lines snap perfectly to integer boundaries to guarantee absolute visual clarity upon export.</description>
     </item>
     <item>
       <title>[Typography &amp; Brand] TM-30 Fidelity Color System for Brand Lighting</title>
       <link>https://sys-vault.github.io/design-prompt-vault/?id=vault-202612040245-2</link>
       <guid isPermaLink="false">vault-202612040245-2</guid>
-      <pubDate>Fri, 04 Dec 2026 02:35:00 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 02:32:00 +0000</pubDate>
       <description>Standard CRI 90 color metrics fail to capture rich material nuances like walnut veneer or deep skin tones, causing physical and digital brand assets to look flat. Upgrading our color workflows to evaluate TM-30 fidelity indexes ensures rich woodgrains and warm tones retain dimensional depth across physical and virtual mediums. | Palette: #2C1D11 #8C5830 #D9C3B0 #F4F1EA | Unlock full Typography &amp; Production Prompt Spec in SYS//VAULT ($19).</description>
     </item>
     <item>
       <title>[AI Prompt Workflow] Local SDXL Retro Poster Palette Discipline</title>
       <link>https://sys-vault.github.io/design-prompt-vault/?id=vault-202612040245-3</link>
       <guid isPermaLink="false">vault-202612040245-3</guid>
-      <pubDate>Fri, 04 Dec 2026 02:34:00 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 02:31:00 +0000</pubDate>
       <description>Building multi-piece print poster collections with local SDXL models requires strict palette discipline and automated vision QA to maintain vintage authenticity. Constraining token weights and color bleed stops modern digital noise from ruining screen-printed analog aesthetics. | Palette: #1C1917 #E05A47 #E8B931 #E7E5E4 | Unlock full Typography &amp; Production Prompt Spec in SYS//VAULT ($19).</description>
     </item>
     <item>
       <title>[AI Prompt Workflow] Anti-Generic AI Color &amp; Layout System</title>
       <link>https://sys-vault.github.io/design-prompt-vault/?id=vault-202612022341-1</link>
       <guid isPermaLink="false">vault-202612022341-1</guid>
-      <pubDate>Wed, 02 Dec 2026 23:29:00 +0000</pubDate>
+      <pubDate>Wed, 02 Dec 2026 23:26:00 +0000</pubDate>
       <description>Standard AI website builders default to repetitive purple gradients and Inter fonts due to training bias. Integrating restricted historical palettes—such as 1933 Japanese color standards—instantly shatters this uniformity and elevates conversions. | Fonts: Tenor Sans + Plus Jakarta Sans | Palette: #C25E38 #4A6B5B #D9C5B2 #2B2B2B | Prompt: Design a high-converting meditation app landing page using a strict historical Japanese color palette of rust terracotta, deep pine, and warm putty. Reject standard tech aesthetics: no purple gradients, no generic rounded cards, and no Inter font. Apply sophisticated editorial layout hierarchy, asymmetric whitespace, tactile organic texture overlays, and high-contrast typography that commands immediate visual authority.</description>
     </item>
     <item>
       <title>[UI &amp; Layout] Roblox Thumbnail High-CTR Composition Matrix</title>
       <link>https://sys-vault.github.io/design-prompt-vault/?id=vault-202612022341-2</link>
       <guid isPermaLink="false">vault-202612022341-2</guid>
-      <pubDate>Wed, 02 Dec 2026 23:28:00 +0000</pubDate>
+      <pubDate>Wed, 02 Dec 2026 23:25:00 +0000</pubDate>
       <description>Top-performing Roblox thumbnails rely on hyper-saturated focal points, extreme subject isolation, and aggressive eye-line framing to dominate crowded feeds. Analyzing hundreds of hits proves that clarity and emotional exaggeration outperform complex background scenes every time. | Palette: #FFDD00 #FF3366 #00E5FF #120428 | Unlock full Typography &amp; Production Prompt Spec in SYS//VAULT ($19).</description>
     </item>
     <item>
       <title>[Motion &amp; 3D] Seamless Pixel Morphing &amp; Alpha Edge Shader</title>
       <link>https://sys-vault.github.io/design-prompt-vault/?id=vault-202612022341-3</link>
       <guid isPermaLink="false">vault-202612022341-3</guid>
-      <pubDate>Wed, 02 Dec 2026 23:27:00 +0000</pubDate>
+      <pubDate>Wed, 02 Dec 2026 23:24:00 +0000</pubDate>
       <description>Advanced browser-based morphing and precise 24px icon alpha handling require exact mathematical edge control to prevent muddy rendering on dark UIs. Mastering pixel-level interpolation creates mesmerizing, infinite loops that captivate users without breaking performance. | Palette: #0F172A #38BDF8 #F43F5E #F8FAFC | Unlock full Typography &amp; Production Prompt Spec in SYS//VAULT ($19).</description>
     </item>
     <item>
       <title>[UI &amp; Layout] Anti-Generic UI: Break the AI Clone</title>
       <link>https://sys-vault.github.io/design-prompt-vault/?id=vault-202612011826-1</link>
       <guid isPermaLink="false">vault-202612011826-1</guid>
-      <pubDate>Tue, 01 Dec 2026 18:11:00 +0000</pubDate>
+      <pubDate>Tue, 01 Dec 2026 18:08:00 +0000</pubDate>
       <description>AI-generated websites are falling into predictable patterns: purple gradients, pill badges, and emoji cards dominate. This system provides a clear blueprint to consciously diverge from these common visual tropes, ensuring brand originality and higher user engagement. | Fonts: Outfit Display + Inter Mono | Palette: #2C3E50 #ECF0F1 #3498DB #E74C3C | Prompt: Generate a minimalist, brutalist-inspired website layout for a B2B SaaS platform. Avoid gradients, pill-shaped elements, and emoji icons. Focus on sharp geometric forms, high-contrast typography, and a distinct, non-standard navigation system. Integrate subtle parallax scrolling for depth, emphasizing content hierarchy.</description>
     </item>
     <item>
       <title>[Motion &amp; 3D] Sagitta-True 3D: Precision Gen-Design</title>
       <link>https://sys-vault.github.io/design-prompt-vault/?id=vault-202612011826-2</link>
       <guid isPermaLink="false">vault-202612011826-2</guid>
-      <pubDate>Tue, 01 Dec 2026 18:10:00 +0000</pubDate>
+      <pubDate>Tue, 01 Dec 2026 18:07:00 +0000</pubDate>
       <description>Rendered curves often translate to faceted reality, leading to costly on-site discrepancies. This system integrates real-world mathematical constraints like Sagitta calculations directly into generative 3D prompts, ensuring designs are not only visually appealing but also structurally accurate and buildable. | Palette: #1A1A1A #FFFFFF #6C7A89 #2ECC71 | Unlock full Typography &amp; Production Prompt Spec in SYS//VAULT ($19).</description>
-    </item>
-    <item>
-      <title>[Typography &amp; Brand] Typographic DNA: AI-Powered Distinction</title>
-      <link>https://sys-vault.github.io/design-prompt-vault/?id=vault-202612011826-3</link>
-      <guid isPermaLink="false">vault-202612011826-3</guid>
-      <pubDate>Tue, 01 Dec 2026 18:09:00 +0000</pubDate>
-      <description>The proliferation of AI font identification tools highlights how easily typefaces can be confused or appear identical. This system leverages micro-typographic details and historical context to generate unique, subtly differentiated font pairings that establish strong, distinct brand identities, preventing generic visual noise. | Palette: #0F1E2E #F8F8F8 #9E5A0B #C0C0C0 | Unlock full Typography &amp; Production Prompt Spec in SYS//VAULT ($19).</description>
-    </item>
-    <item>
-      <title>[UI &amp; Layout] Anti-Generic AI Layout Breaker</title>
-      <link>https://sys-vault.github.io/design-prompt-vault/?id=vault-202611301054-1</link>
-      <guid isPermaLink="false">vault-202611301054-1</guid>
-      <pubDate>Mon, 30 Nov 2026 10:36:00 +0000</pubDate>
-      <description>AI-generated websites often converge on identical layouts, leading to brand indistinguishability. This system introduces asymmetry and a distinct content hierarchy, immediately setting a design apart from common templates. | Fonts: Inter Semibold + IBM Plex Sans | Palette: #1A1A2E #E94560 #F7CAC9 #90B8F8 | Prompt: Design a website hero section with a 70/30 asymmetric grid. Left: Bold, oversized headline and a single call-to-action button. Right: Abstract, dynamic SVG animation illustrating key benefit. Ensure no pill badges or emoji cards. Use subtle gradient only on button hover.</description>
-    </item>
-    <item>
-      <title>[Motion &amp; 3D] Sagitta-True Arc Motion</title>
-      <link>https://sys-vault.github.io/design-prompt-vault/?id=vault-202611301054-2</link>
-      <guid isPermaLink="false">vault-202611301054-2</guid>
-      <pubDate>Mon, 30 Nov 2026 10:35:00 +0000</pubDate>
-      <description>The disconnect between smooth renders and faceted real-world constructs erodes trust in digital visualization. This workflow prioritizes mathematically precise faceting, ensuring 3D motion accurately reflects buildable geometry and enhances perceived realism. | Palette: #2C3E50 #ECF0F1 #3498DB #E74C3C | Unlock full Typography &amp; Production Prompt Spec in SYS//VAULT ($19).</description>
     </item>
   </channel>
 </rss>
