@@ -1,5 +1,53 @@
 [
   {
+    "id": "vault-202612141642-1",
+    "date": "2026-12-14",
+    "title": "Accessible Light-Grey UI Contrast Matrix",
+    "category": "UI & Layout",
+    "trend_signal": "Light grey text on white backgrounds remains the single most common accessibility failure in modern SaaS interfaces. Elevating semantic text contrast ratios past 4.5:1 ensures compliance while retaining clean, minimalist mockup aesthetics.",
+    "typography_pairing": "Inter Display + Inter Variable",
+    "color_palette": [
+      "#FFFFFF",
+      "#F8FAFC",
+      "#475569",
+      "#0F172A"
+    ],
+    "pro_prompt_system": "Design a high-converting B2B SaaS dashboard UI component using a strict white and slate color system. Ensure primary typography utilizes a minimum 4.5:1 contrast ratio against background surfaces. Apply subtle, accessible drop shadows and 8px grid layouts for optimal readability and modern layout hierarchy.",
+    "is_pro_vault": false
+  },
+  {
+    "id": "vault-202612141642-2",
+    "date": "2026-12-14",
+    "title": "Zero-WebGL 8KB Mesh Gradient Engine",
+    "category": "Motion & 3D",
+    "trend_signal": "Soft, slowly moving colour backgrounds dominate SaaS landing pages, but heavy WebGL implementations slow down initial load times. Utilizing lightweight CSS blur and SVG filters achieves silky-smooth ambient backdrops under 8KB.",
+    "typography_pairing": "Plus Jakarta Sans + JetBrains Mono",
+    "color_palette": [
+      "#090D16",
+      "#3B2A59",
+      "#1E5B53",
+      "#6B3842"
+    ],
+    "pro_prompt_system": "Generate a production-ready CSS and SVG specification for an ultra-lightweight animated mesh gradient background. Utilize multi-stop radial gradients combined with native CSS hardware-accelerated transforms and low-cost blur filters. The output must render smooth, 60fps organic color morphing without invoking WebGL context or heavy JavaScript libraries.",
+    "is_pro_vault": true
+  },
+  {
+    "id": "vault-202612141642-3",
+    "date": "2026-12-14",
+    "title": "Autonomous Agent Delegation Interface UX",
+    "category": "AI Prompt Workflow",
+    "trend_signal": "As AI shifts from direct chat to autonomous multi-agent delegation, user interfaces must evolve from rigid prompt boxes to fluid oversight dashboards. Designing for delegation requires transparent status cues, intervention triggers, and audit-ready execution notes.",
+    "typography_pairing": "Space Grotesk + Fira Code",
+    "color_palette": [
+      "#0F1117",
+      "#1A1D29",
+      "#38BDF8",
+      "#34D399"
+    ],
+    "pro_prompt_system": "Architect an enterprise AI agent delegation interface featuring real-time task partitioning, human-in-the-loop intervention thresholds, and audit log streams. Incorporate micro-interactions that communicate agent intent, confidence scores, and asynchronous status updates cleanly across complex workflow states.",
+    "is_pro_vault": true
+  },
+  {
     "id": "vault-202612131521-1",
     "date": "2026-12-13",
     "title": "Accessible Micro-Contrast UI System",
