@@ -1,5 +1,53 @@
 [
   {
+    "id": "vault-202612152104-1",
+    "date": "2026-12-15",
+    "title": "Interactive Catalog Interface Architecture",
+    "category": "UI & Layout",
+    "trend_signal": "Product catalogs are shifting from static grid lists to fully interactive interface layers with micro-interactions. Designing them with web-level state management dramatically boosts conversion rates.",
+    "typography_pairing": "Syne Display + Inter Variable",
+    "color_palette": [
+      "#0F1115",
+      "#22262E",
+      "#E5E7EB",
+      "#3B82F6"
+    ],
+    "pro_prompt_system": "Design a high-conversion e-commerce catalog UI where each product card functions as a dynamic interactive module. Incorporate live stock states, instant-preview hover states, modular spacing, and clear typography hierarchy. Clean vector aesthetic, high-contrast dark mode foundation with luminous cobalt interactive accents.",
+    "is_pro_vault": false
+  },
+  {
+    "id": "vault-202612152104-2",
+    "date": "2026-12-15",
+    "title": "Aero-Efficient Minimalist Vehicle Rendering",
+    "category": "Motion & 3D",
+    "trend_signal": "Precision engineering specs like Cd 0.188 drag coefficients demand ultra-clean, clinical visual validation. Translating real-world aerodynamic data into hyper-realistic 3D showcases builds immediate high-end brand trust.",
+    "typography_pairing": "Neue Haas Grotesk + JetBrains Mono",
+    "color_palette": [
+      "#0A0A0A",
+      "#262626",
+      "#A3A3A3",
+      "#FAFAFA"
+    ],
+    "pro_prompt_system": "Cinematic studio 3D render of an ultra-aerodynamic electric GT sedan featuring an extreme low-drag teardrop silhouette, matte titanium finish, seamless flush glazing, and subtle computational airflow particle streams wrapping the chassis. Volumetric soft-box lighting, dark minimalist cyclorama background, photorealistic 8k resolution, ray-traced reflections.",
+    "is_pro_vault": true
+  },
+  {
+    "id": "vault-202612152104-3",
+    "date": "2026-12-15",
+    "title": "OLED-Optimized Multi-Screen Split Grid",
+    "category": "UI & Layout",
+    "trend_signal": "Multi-display watch face layouts require absolute black values and precise mathematical cropping to prevent bleeding. Optimizing assets for high-density OLED grids ensures flawless visual continuity.",
+    "typography_pairing": "SF Pro Display + SF Mono",
+    "color_palette": [
+      "#000000",
+      "#1C1C1E",
+      "#0A84FF",
+      "#32D74B"
+    ],
+    "pro_prompt_system": "A precise minimalist multi-panel UI layout displaying one continuous abstract fluid gradient across eight distinct Apple Watch display cells. True OLED black background (#000000), razor-thin 1px dark gray grid separators, vibrant cobalt and neon green chromatic accents, high-end technical design system aesthetic.",
+    "is_pro_vault": true
+  },
+  {
     "id": "vault-202612141642-1",
     "date": "2026-12-14",
     "title": "Accessible Light-Grey UI Contrast Matrix",
