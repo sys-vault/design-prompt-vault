@@ -1,5 +1,53 @@
 [
   {
+    "id": "vault-202612170757-1",
+    "date": "2026-12-17",
+    "title": "Small-Firm Four-Question Landing Page Grid",
+    "category": "UI & Layout",
+    "trend_signal": "Small-firm websites convert best when replacing generic fluff with a strict four-question hierarchy. Structuring the initial viewport to immediately address core user friction drastically reduces bounce rates.",
+    "typography_pairing": "Cabinet Grotesk + Inter",
+    "color_palette": [
+      "#0F172A",
+      "#38BDF8",
+      "#F8FAFC",
+      "#0284C7"
+    ],
+    "pro_prompt_system": "Design a high-converting, minimalist single-column landing page layout optimized for small professional firms. Implement a strict vertical sequence answering four vital visitor questions in the exact order of user cognitive load. Use generous whitespace, high-contrast typography, clear micro-interactions, and a persistent conversion anchor in the bottom viewport quadrant. Modern SaaS aesthetic, conversion-first UX.",
+    "is_pro_vault": false
+  },
+  {
+    "id": "vault-202612170757-2",
+    "date": "2026-12-17",
+    "title": "Recursive 17-Level Autonomous Agent UI Framework",
+    "category": "UI & Layout",
+    "trend_signal": "As autonomous multi-agent chains scale to dozens of hidden recursive levels, interface design must evolve to visualize complex depth without cognitive overload. Node-graph visualizers that collapse deep hierarchies keep users informed and in control.",
+    "typography_pairing": "JetBrains Mono + Plus Jakarta Sans",
+    "color_palette": [
+      "#090D16",
+      "#1E293B",
+      "#10B981",
+      "#6366F1"
+    ],
+    "pro_prompt_system": "Generate a futuristic, dark-mode dashboard interface designed to monitor deep recursive multi-agent execution chains up to 17 levels deep. The UI features collapsible node trees, real-time telemetry graphs, status glowing indicator badges, and audit trail panels. Cyber-industrial aesthetic, glassmorphic floating nodes, high data density, neon accent lighting on deep dependency paths.",
+    "is_pro_vault": true
+  },
+  {
+    "id": "vault-202612170757-3",
+    "date": "2026-12-17",
+    "title": "Unlimited Design Agency Sprint Queue Visualizer",
+    "category": "UI & Layout",
+    "trend_signal": "Flat-rate unlimited design subscription models thrive on transparency and predictable output velocity. Visualizing a week-by-week request queue with clear stage markers builds instant trust and accelerates client onboarding.",
+    "typography_pairing": "Syne + Space Grotesk",
+    "color_palette": [
+      "#18181B",
+      "#71717A",
+      "#FAFAFA",
+      "#F43F5E"
+    ],
+    "pro_prompt_system": "Create a modern Kanban-style request queue dashboard tailored for monthly unlimited graphic design subscription agencies. Features include clear weekly swimlanes, active revision indicators, drag-and-drop priority sorting cards, and sleek status badges. Clean editorial brutalism, high typographic contrast, vibrant coral action markers, designed for maximum operational transparency.",
+    "is_pro_vault": true
+  },
+  {
     "id": "vault-202612161303-1",
     "date": "2026-12-16",
     "title": "Four-Beat Micro-Landing Page Conversion Architecture",
