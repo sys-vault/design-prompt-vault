@@ -1,5 +1,53 @@
 [
   {
+    "id": "vault-202612180737-1",
+    "date": "2026-12-18",
+    "title": "Tailwind AI-Tokenized Design System Grid",
+    "category": "UI & Layout",
+    "trend_signal": "Modern SaaS and blog indexes rely on clean, sidebar-less grids optimized for AI code generation and quick visual scanning. Leveraging HSL color systems directly inside Tailwind config files ensures effortless, mathematically precise hover states and token scaling.",
+    "typography_pairing": "Plus Jakarta Sans + JetBrains Mono",
+    "color_palette": [
+      "#0f172a",
+      "#3b82f6",
+      "#f8fafc",
+      "#64748b"
+    ],
+    "pro_prompt_system": "Act as an elite frontend design architect. Create a minimalist Tailwind CSS blog index and SaaS dashboard layout featuring a strict 3-column responsive grid with zero sidebars. Use HSL CSS variables for automated dark mode and state scaling. Include clean card containers with subtle 1px borders, generous padding, and clear typographic hierarchy optimized for instant user comprehension.",
+    "is_pro_vault": false
+  },
+  {
+    "id": "vault-202612180737-2",
+    "date": "2026-12-18",
+    "title": "Frictionless Conversion Login & Auth Flow",
+    "category": "UI & Layout",
+    "trend_signal": "High-converting login pages eliminate cognitive load through inline error handling, clear password visibility toggles, and prioritized social auth flows. Strategic micro-illustrations provide emotional anchoring without obstructing the core authentication path.",
+    "typography_pairing": "Inter Display + Inter",
+    "color_palette": [
+      "#18181b",
+      "#6366f1",
+      "#fafafa",
+      "#a1a1aa"
+    ],
+    "pro_prompt_system": "Design a high-conversion modern authentication interface in Figma using a split-screen layout. The left side features an intuitive login card with inline validation states, clear password reveal toggles, and strategically ordered social login buttons. The right side contains a dynamic, context-aware brand illustration using minimal flat geometry that reflects user engagement securely.",
+    "is_pro_vault": true
+  },
+  {
+    "id": "vault-202612180737-3",
+    "date": "2026-12-18",
+    "title": "Offline-First Resilient UI Architecture",
+    "category": "AI Prompt Workflow",
+    "trend_signal": "Apps built for unstable network environments rely on deterministic state caching and hand-drawn tactile visual cues to communicate synchronization status. Integrating offline indicators directly into the design system prevents user panic during sudden connection drops.",
+    "typography_pairing": "Syne + Space Grotesk",
+    "color_palette": [
+      "#09090b",
+      "#f59e0b",
+      "#27272a",
+      "#e4e4e7"
+    ],
+    "pro_prompt_system": "Generate a comprehensive UI design system component library for an offline-first mobile application. Include distinct, tactile hand-drawn illustration assets and visual indicators for network synchronization states. Specify precise token structures using HSL variables to dynamically shift interface saturation when transitioning between online and offline operational modes.",
+    "is_pro_vault": true
+  },
+  {
     "id": "vault-202612170757-1",
     "date": "2026-12-17",
     "title": "Small-Firm Four-Question Landing Page Grid",
