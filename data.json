@@ -1,5 +1,53 @@
 [
   {
+    "id": "vault-202612190718-1",
+    "date": "2026-12-19",
+    "title": "Curved Sticker Typography Layout Generator",
+    "category": "Typography & Brand",
+    "trend_signal": "Curved holiday sticker aesthetics drive high click-through rates on digital marketplaces and print-on-demand storefronts. Transparent matte edge cleanup ensures crisp asset integration across diverse UI backgrounds.",
+    "typography_pairing": "Outfit Black + Inter Regular",
+    "color_palette": [
+      "#1A1A1A",
+      "#FFFFFF",
+      "#FF3B30",
+      "#34C759"
+    ],
+    "pro_prompt_system": "Create a die-cut round holiday sticker design featuring bold, center-curved text following the exact upper perimeter arc. Vibrant seasonal color palette, clean vector linework, isolated on a pure white background with a subtle drop shadow and realistic matte paper texture.",
+    "is_pro_vault": false
+  },
+  {
+    "id": "vault-202612190718-2",
+    "date": "2026-12-19",
+    "title": "Pixel-Art Technical Sheet UI Hero",
+    "category": "UI & Layout",
+    "trend_signal": "Pixel-art technical sheets subvert standard SaaS gradient hero sections, instantly capturing developer attention. Integrating keyboard-shortcut buttons with a live agent console creates an interactive, nostalgic aesthetic that boosts engagement.",
+    "typography_pairing": "Press Start 2P + JetBrains Mono",
+    "color_palette": [
+      "#0F172A",
+      "#38BDF8",
+      "#F43F5E",
+      "#E2E8F0"
+    ],
+    "pro_prompt_system": "Design a high-detail technical blueprint landing page hero in a retro pixel-art aesthetic. Featuring a live AI agent console interface, keyboard-shortcut micro-buttons, isometric layout grid, precise wireframe annotations, and high-contrast developer tooling color scheme.",
+    "is_pro_vault": true
+  },
+  {
+    "id": "vault-202612190718-3",
+    "date": "2026-12-19",
+    "title": "AI Product Composite 2-Step Merge Pipeline",
+    "category": "AI Prompt Workflow",
+    "trend_signal": "Standard AI product composites often look artificial due to mismatched lighting and lack of ambient occlusion. A rigorous two-step merge and enhance pipeline harmonizes shadow vectors and surface reflections for commercial-grade conversion.",
+    "typography_pairing": "Syne Bold + Plus Jakarta Sans",
+    "color_palette": [
+      "#0B0F19",
+      "#6366F1",
+      "#A855F7",
+      "#F8FAFC"
+    ],
+    "pro_prompt_system": "Generate a commercial e-commerce product composite baseplate with studio rim lighting, soft ambient occlusion shadows, and realistic surface reflections. Calibrated for seamless foreground-background color matching, high dynamic range matte finish, and cinematic depth of field.",
+    "is_pro_vault": true
+  },
+  {
     "id": "vault-202612180737-1",
     "date": "2026-12-18",
     "title": "Tailwind AI-Tokenized Design System Grid",
