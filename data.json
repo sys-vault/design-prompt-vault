@@ -1,5 +1,53 @@
 [
   {
+    "id": "vault-202612200728-1",
+    "date": "2026-12-20",
+    "title": "Interactive Trunk Integrations Hero System",
+    "category": "UI & Layout",
+    "trend_signal": "Static logo grids fail to capture ecosystem complexity and product scale. A dynamic split layout featuring a central animated trunk connecting app nodes sequentially drives higher conversion by visually demonstrating active data flow.",
+    "typography_pairing": "Syne + Inter Variable",
+    "color_palette": [
+      "#0F1117",
+      "#262A36",
+      "#38BDF8",
+      "#F8FAFC"
+    ],
+    "pro_prompt_system": "Design a modern SaaS hero component using React and Motion with a split layout. The left side features bold typography and live metric counters, while the right side displays an animated vertical trunk line sequentially connecting glowing app integration nodes with smooth spring physics and subtle trailing particle effects.",
+    "is_pro_vault": false
+  },
+  {
+    "id": "vault-202612200728-2",
+    "date": "2026-12-20",
+    "title": "Browser-Based Vector Graffiti Lettering Pipeline",
+    "category": "Typography & Brand",
+    "trend_signal": "Static AI-generated graffiti images limit real-world usage in posters and murals. Interactive browser-based lettering editors that treat spray strokes as editable vector systems unlock authentic, customizable street typography for commercial streetwear brands.",
+    "typography_pairing": "Permanent Marker + JetBrains Mono",
+    "color_palette": [
+      "#121212",
+      "#FF2A6D",
+      "#05D9E8",
+      "#F9F8F8"
+    ],
+    "pro_prompt_system": "Generate vector-ready urban graffiti letterforms featuring fluid drip textures, dimensional chrome fills, and sharp high-contrast drop shadows. Isolate the custom lettering on a solid pure black background, optimized for real-time SVG path conversion, layering, and multi-color vector extrusion in browser canvas engines.",
+    "is_pro_vault": true
+  },
+  {
+    "id": "vault-202612200728-3",
+    "date": "2026-12-20",
+    "title": "Hyperlinked 3-Theme Digital Planner Navigation Graph",
+    "category": "UI & Layout",
+    "trend_signal": "Digital planners are complex navigation networks rather than simple static PDFs. Architecting multi-theme hyperlink structures with optimized GoodNotes sticker integration reduces user friction and transforms flat documents into fluid productivity systems.",
+    "typography_pairing": "Playfair Display + Plus Jakarta Sans",
+    "color_palette": [
+      "#1E1B18",
+      "#D9C5B2",
+      "#8C6D53",
+      "#F7F5F0"
+    ],
+    "pro_prompt_system": "Create a high-density, multi-theme digital planner layout in PDF format featuring 8,409 cross-linked navigation tabs, minimalist grid paper textures, and modular aesthetic sticker panels. Ensure absolute coordinate mapping for GoodNotes hyperlinks, warm editorial contrast, and clean touch-target zones across tablet viewports.",
+    "is_pro_vault": true
+  },
+  {
     "id": "vault-202612190718-1",
     "date": "2026-12-19",
     "title": "Curved Sticker Typography Layout Generator",
