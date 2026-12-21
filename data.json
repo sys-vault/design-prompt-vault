@@ -1,5 +1,53 @@
 [
   {
+    "id": "vault-202612210816-1",
+    "date": "2026-12-21",
+    "title": "Frictionless Print QR Poster System",
+    "category": "UI & Layout",
+    "trend_signal": "High-intent physical touchpoints like local review QR codes require absolute print fidelity and zero-friction generation. Clean vector-based generation with offline canvas rendering ensures production-ready 300 DPI output instantly.",
+    "typography_pairing": "Cabinet Grotesk + Inter",
+    "color_palette": [
+      "#0A0A0A",
+      "#FFFFFF",
+      "#4F46E5",
+      "#F3F4F6"
+    ],
+    "pro_prompt_system": "Design a high-converting retail counter display poster featuring a bold, scannable QR code anchored in the visual center. Clean minimalist layout, high-contrast typography reading 'Scan to Leave a Review', premium matte paper texture preview, crisp vector lines, professional commercial signage aesthetic, 300 DPI composition, studio lighting.",
+    "is_pro_vault": false
+  },
+  {
+    "id": "vault-202612210816-2",
+    "date": "2026-12-21",
+    "title": "Algorithmic Pinterest Grid Layout Suite",
+    "category": "UI & Layout",
+    "trend_signal": "E-commerce and blog discovery thrives on algorithmic variation, rewarding creators who deploy diverse 1000x1500 templates rapidly. Client-side canvas generators eliminate backend bottlenecks entirely for high-volume content distribution.",
+    "typography_pairing": "Playfair Display + Plus Jakarta Sans",
+    "color_palette": [
+      "#18181B",
+      "#FAFAFA",
+      "#E11D48",
+      "#FEF2F2"
+    ],
+    "pro_prompt_system": "Create a high-performing Pinterest pin template set, 1000x1500 vertical aspect ratio. Asymmetric editorial layout combining oversized serif headline typography, floating product mockups with soft drop shadows, and structured negative space. Sophisticated lifestyle aesthetic, conversion-focused visual hierarchy, trending pastel and neutral color blocking.",
+    "is_pro_vault": true
+  },
+  {
+    "id": "vault-202612210816-3",
+    "date": "2026-12-21",
+    "title": "Kinetic Time-Compression Feature Section",
+    "category": "Motion & 3D",
+    "trend_signal": "Abstract benefit claims like saving 10 hours fail without tangible visual proof; animating a week grid shrinking in real-time converts abstract numbers into visceral relief. Motion-driven UI components capture attention where static text bounces.",
+    "typography_pairing": "Syne + JetBrains Mono",
+    "color_palette": [
+      "#09090B",
+      "#27272A",
+      "#10B981",
+      "#ECFDF5"
+    ],
+    "pro_prompt_system": "Construct a sleek SaaS feature section interface mockup featuring a kinetic timeline widget that visually compresses seven calendar days into five via fluid spring physics. High-tech dark mode UI, glowing emerald status indicators, crisp glassmorphism cards, modern micro-interactions, clean layout grid.",
+    "is_pro_vault": true
+  },
+  {
     "id": "vault-202612200728-1",
     "date": "2026-12-20",
     "title": "Interactive Trunk Integrations Hero System",
