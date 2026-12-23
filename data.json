@@ -1,5 +1,53 @@
 [
   {
+    "id": "vault-202612230810-1",
+    "date": "2026-12-23",
+    "title": "Pin-Code Community Notification Architecture",
+    "category": "UI & Layout",
+    "trend_signal": "Local-first social feeds require extreme restraint to maintain a sense of intimate community trust. Designing sparse, low-density notification badges prevents engagement fatigue in hyper-local networks.",
+    "typography_pairing": "Plus Jakarta Sans + Inter",
+    "color_palette": [
+      "#0F172A",
+      "#38BDF8",
+      "#F8FAFC",
+      "#334155"
+    ],
+    "pro_prompt_system": "Design a hyper-local mobile notification system layout for a regional social feed. Emphasize whitespace, subtle drop shadows, micro-badges indicating geographic proximity by postal code, and high contrast typography. Clean card components, minimalist action buttons, dark mode optimized, UI/UX dashboard asset.",
+    "is_pro_vault": false
+  },
+  {
+    "id": "vault-202612230810-2",
+    "date": "2026-12-23",
+    "title": "Wuxia Idle RPG Build Synergy Matrix",
+    "category": "UI & Layout",
+    "trend_signal": "Balancing complex combat mechanics across 24 skills with limited slot capacity demands immediate visual feedback. Color-coded synergy linkages prevent cognitive overload during inventory management.",
+    "typography_pairing": "Cinzel Decorative + JetBrains Mono",
+    "color_palette": [
+      "#18181B",
+      "#DC2626",
+      "#FACC15",
+      "#27272A"
+    ],
+    "pro_prompt_system": "Create a high-density RPG skill slot interface for an idle wuxia game. Show four active skill slots connected to a pool of 24 martial arts via glowing rune lines. Dynamic visual feedback, risk-reward expedition maps, inventory layout, dark fantasy UI aesthetic, 8k resolution, Unreal Engine 5 render style.",
+    "is_pro_vault": true
+  },
+  {
+    "id": "vault-202612230810-3",
+    "date": "2026-12-23",
+    "title": "Kling 4.5 Static Mockup Motion Bridge",
+    "category": "AI Prompt Workflow",
+    "trend_signal": "Transforming static landing page designs into high-end video demos using advanced video generation models eliminates tedious screen recording. This workflow accelerates product marketing asset delivery by 80%.",
+    "typography_pairing": "Space Grotesk + Fira Code",
+    "color_palette": [
+      "#09090B",
+      "#6366F1",
+      "#A855F7",
+      "#FAFAFA"
+    ],
+    "pro_prompt_system": "Generate a smooth cinematic camera pan across a high-tech SaaS landing page UI mockup. Smooth UI transitions, realistic mouse cursor interactions, subtle glow effects on interactive design tokens, cinematic depth of field, 4k resolution, seamless motion demo for Kling 4.5 video generation engine.",
+    "is_pro_vault": true
+  },
+  {
     "id": "vault-202612210816-1",
     "date": "2026-12-21",
     "title": "Frictionless Print QR Poster System",
