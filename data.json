@@ -1,5 +1,53 @@
 [
   {
+    "id": "vault-202612240807-1",
+    "date": "2026-12-24",
+    "title": "Frutiger Aero Dynamic GitHub Aquarium System",
+    "category": "UI & Layout",
+    "trend_signal": "Integrating nostalgic Y2K gloss and live-updating data streams turns static developer profiles into high-engagement interactive exhibits. This aesthetic exploits high-gloss skeuomorphism and aquatic gradients to dramatically boost visitor dwell time.",
+    "typography_pairing": "Geist Display + JetBrains Mono",
+    "color_palette": [
+      "#00B4D8",
+      "#90E0EF",
+      "#CAF0F8",
+      "#03045E"
+    ],
+    "pro_prompt_system": "Create a high-gloss Frutiger Aero dashboard widget for a developer profile. Featuring translucent glassmorphic panels, bubbly aqua gradients, floating bubbles, and a live-updating SVG data stream that reacts to system health metrics. Render in crystal-clear web vector style with luminous cyan and deep ocean blue accents, capturing early 2000s optimistic digital design.",
+    "is_pro_vault": false
+  },
+  {
+    "id": "vault-202612240807-2",
+    "date": "2026-12-24",
+    "title": "Layered Generative AI Vector Poster Architecture",
+    "category": "AI Prompt Workflow",
+    "trend_signal": "Moving from flat AI generations to cleanly separated vector layers allows immediate production-ready deployment without manual asset extraction. Brands save hundreds of hours by leveraging AI that outputs organized, modular layout stems.",
+    "typography_pairing": "Syne Bold + Inter Variable",
+    "color_palette": [
+      "#FF5964",
+      "#35A7FF",
+      "#E6AF2E",
+      "#2A2D34"
+    ],
+    "pro_prompt_system": "Generate a modern editorial layout poster with fully isolated visual layers. Output explicit vector path boundaries, separate background gradients, isolated typography placement masks, and distinct foreground hero elements. Maintain a strict design system grid, featuring high-contrast geometric typography, vibrant accent blocking, and a modular composition built for instant After Effects or Figma ingestion.",
+    "is_pro_vault": true
+  },
+  {
+    "id": "vault-202612240807-3",
+    "date": "2026-12-24",
+    "title": "Zero-Tutorial 3D Spatial Container Loading Grid",
+    "category": "Motion & 3D",
+    "trend_signal": "Teaching complex 3D spatial orientation through intuitive physics-based container puzzles bypasses cognitive fatigue for casual users. This interaction pattern ensures seamless UX onboarding without relying on text instructions.",
+    "typography_pairing": "Outfit Black + Space Mono",
+    "color_palette": [
+      "#1A1A2E",
+      "#16213E",
+      "#0F3460",
+      "#E94560"
+    ],
+    "pro_prompt_system": "Design an isometric 3D puzzle interface for a cargo loading simulator. Implement snappy, tactile snap-to-grid physics, glowing drop zones, and clear color-coded spatial feedback states. The visual tone must be clean industrial minimal, utilizing high-contrast warning accents, matte steel surfaces, and ambient occlusion shadows that clearly indicate depth and spatial volume for casual players.",
+    "is_pro_vault": true
+  },
+  {
     "id": "vault-202612230810-1",
     "date": "2026-12-23",
     "title": "Pin-Code Community Notification Architecture",
