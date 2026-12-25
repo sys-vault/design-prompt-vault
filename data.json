@@ -1,5 +1,53 @@
 [
   {
+    "id": "vault-202612250826-1",
+    "date": "2026-12-25",
+    "title": "Design.md Agent Consistency Protocol",
+    "category": "AI Prompt Workflow",
+    "trend_signal": "Coding agents frequently break screen-to-screen visual continuity across fresh sessions due to missing state instructions. Maintaining a strict DESIGN.md file eliminates design drift and saves hundreds of hours in manual QA.",
+    "typography_pairing": "Geist Sans + JetBrains Mono",
+    "color_palette": [
+      "#0A0A0A",
+      "#EDEDED",
+      "#3B82F6",
+      "#10B981"
+    ],
+    "pro_prompt_system": "Act as an elite frontend design architect. Read the existing DESIGN.md layout tokens before generating any new UI component. Ensure all spacing, typography scales, and border radii strictly inherit from the master design system specification to prevent cross-session visual drift.",
+    "is_pro_vault": false
+  },
+  {
+    "id": "vault-202612250826-2",
+    "date": "2026-12-25",
+    "title": "Wireframe Identity & Access Shield Motion",
+    "category": "Motion & 3D",
+    "trend_signal": "As AI-generated entities and automated user agents proliferate, products must visually communicate permissioned access and cryptographic proof. This wireframe dissolve effect builds immediate trust by visualizing digital identity verification.",
+    "typography_pairing": "Syne + Space Grotesk",
+    "color_palette": [
+      "#030712",
+      "#1E293B",
+      "#38BDF8",
+      "#F43F5E"
+    ],
+    "pro_prompt_system": "Create a 3D motion graphic sequence of a translucent wireframe officer dissolving into digital pixels alongside a glowing holographic ID badge and security shield. Cinematic lighting, volumetric blue and magenta ray-tracing, crisp vector outlines, Unreal Engine 5 render style, 8k resolution, ultra-detailed particle disintegration.",
+    "is_pro_vault": true
+  },
+  {
+    "id": "vault-202612250826-3",
+    "date": "2026-12-25",
+    "title": "Browser-Based Commercial Title Typography",
+    "category": "Typography & Brand",
+    "trend_signal": "Streamlining rapid thumbnail and slide title creation directly in the browser bypasses heavy local software and font installation friction. Utilizing instant 2x/3x transparent PNG exports accelerates elite content deployment speed.",
+    "typography_pairing": "Clash Display + Inter",
+    "color_palette": [
+      "#111827",
+      "#F9FAFB",
+      "#F59E0B",
+      "#6366F1"
+    ],
+    "pro_prompt_system": "Design a high-conversion editorial cover layout featuring oversized, heavy-weight display typography with a transparent background. High contrast, sharp vector edges, optimal kerning, export-ready for 3x retina displays, commercial licensing compliance aesthetic.",
+    "is_pro_vault": true
+  },
+  {
     "id": "vault-202612240807-1",
     "date": "2026-12-24",
     "title": "Frutiger Aero Dynamic GitHub Aquarium System",
