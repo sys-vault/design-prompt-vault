@@ -1,5 +1,53 @@
 [
   {
+    "id": "vault-202612260801-1",
+    "date": "2026-12-26",
+    "title": "Browser-Ready Transparent PNG Title Generator",
+    "category": "Typography & Brand",
+    "trend_signal": "Testing commercial fonts directly in the browser bypasses legacy desktop installation fatigue, speeding up rapid layout iteration for editorial covers. Exporting multi-resolution transparent titles ensures crisp vector-grade asset placement across varying modern display viewports.",
+    "typography_pairing": "Syne Bold + Space Grotesk Regular",
+    "color_palette": [
+      "#0B0F19",
+      "#3B82F6",
+      "#F3F4F6",
+      "#10B981"
+    ],
+    "pro_prompt_system": "Render an ultra-clean, typographic title lockup on a transparent alpha background. Display font Syne Bold, tracking set tight at -0.04em, featuring subtle clean edge extrusion with neutral ambient occlusion shadows. High-resolution export asset ready for high-PPI overlay layout compositing, minimalist aesthetic, 8k resolution, cinematic render pass.",
+    "is_pro_vault": false
+  },
+  {
+    "id": "vault-202612260801-2",
+    "date": "2026-12-26",
+    "title": "AI Agent Identity & Cryptographic Badge Mesh",
+    "category": "UI & Layout",
+    "trend_signal": "As synthetic entities generate authenticated credentials, UI design systems must visually communicate proof of permission and algorithmic origin. Wireframe officer nodes dissolving into pixel matrices create an immediate psychological cue for digital authorization states.",
+    "typography_pairing": "JetBrains Mono Bold + Inter Tight",
+    "color_palette": [
+      "#020617",
+      "#06B6D4",
+      "#6366F1",
+      "#94A3B8"
+    ],
+    "pro_prompt_system": "Cinematic 3D render of a futuristic digital ID badge and authorization shield, with a wireframe military officer profile dissolving into glowing teal and indigo data pixels. Holographic interface layers, floating access keys, encrypted cryptographic hash sequences in the background, sharp geometric lighting, macro lens depth of field, Octane render engine, 8k.",
+    "is_pro_vault": true
+  },
+  {
+    "id": "vault-202612260801-3",
+    "date": "2026-12-26",
+    "title": "DESIGN.md Multi-Session UI Consistency Engine",
+    "category": "AI Prompt Workflow",
+    "trend_signal": "Relying on transient AI chat sessions causes design drift, breaking token bindings and spacing rhythms between builds. Enforcing a persistent root-level DESIGN.md specification ensures autonomous coding agents maintain strict multi-screen layout parity.",
+    "typography_pairing": "Geist Mono Medium + Plus Jakarta Sans",
+    "color_palette": [
+      "#18181B",
+      "#27272A",
+      "#FAFAFA",
+      "#EF4444"
+    ],
+    "pro_prompt_system": "Act as a Lead Design Systems Architect. Parse the attached DESIGN.md specifications before generating any code or UI layout components. Ensure color tokens, spacing scales, typography hierarchies, and component padding rules remain strictly identical across separate generation sessions. Output clean, modular Tailwind CSS and React component trees adhering perfectly to the design ruleset.",
+    "is_pro_vault": true
+  },
+  {
     "id": "vault-202612250826-1",
     "date": "2026-12-25",
     "title": "Design.md Agent Consistency Protocol",
