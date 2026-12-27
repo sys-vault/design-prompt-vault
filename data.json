@@ -1,5 +1,53 @@
 [
   {
+    "id": "vault-202612270802-1",
+    "date": "2026-12-27",
+    "title": "Dense Console Accent Hierarchy System",
+    "category": "UI & Layout",
+    "trend_signal": "Dense financial reconciliation interfaces fail when every error state competes for attention. Using a single, highly saturated accent colour against a muted, high-contrast monochrome console directs the eye instantly to critical actionable items.",
+    "typography_pairing": "JetBrains Mono + Inter",
+    "color_palette": [
+      "#0F1117",
+      "#1E2330",
+      "#8B949E",
+      "#FF3B30"
+    ],
+    "pro_prompt_system": "Design a high-density financial reconciliation dashboard UI utilizing a strict dark charcoal interface foundation. Implement a single neon-coral accent colour strictly for unverified state discrepancies and critical mismatches. Maintain WCAG AAA contrast compliance across all tabular row items, ensuring maximum legibility for dense numbers and transaction IDs in modern enterprise fintech applications.",
+    "is_pro_vault": false
+  },
+  {
+    "id": "vault-202612270802-2",
+    "date": "2026-12-27",
+    "title": "Algorithmic Glyphs & Stroke Engine Prompt",
+    "category": "Typography & Brand",
+    "trend_signal": "Handwriting-style variable fonts generated via procedural stroke engines bridge the gap between mechanical digital type and human warmth. Maintaining consistent baseline rhythm while varying stroke pressure prevents AI-assisted typography from looking repetitive.",
+    "typography_pairing": "Custom Stroke-Engine Script + IBM Plex Sans",
+    "color_palette": [
+      "#F7F4EF",
+      "#E2DDD5",
+      "#2B2B2B",
+      "#C25E38"
+    ],
+    "pro_prompt_system": "Generate a complete character set for a modern diary typography system utilizing variable stroke weight and organic calligraphic asymmetry. The prompt must enforce a consistent x-height and natural ink bleed effect across glyphs, optimized for procedural font generation pipelines. Style: minimalist editorial, tactile, highly legible at 12pt body size.",
+    "is_pro_vault": true
+  },
+  {
+    "id": "vault-202612270802-3",
+    "date": "2026-12-27",
+    "title": "Scan-Optimized Branded QR Vector System",
+    "category": "AI Prompt Workflow",
+    "trend_signal": "Stylized QR codes frequently fail field scans because artistic embedding compromises the quiet zone and finder pattern integrity. Enforcing strict geometric boundaries around data modules while maintaining aesthetic brand integration guarantees 100% scan reliability across all mobile devices.",
+    "typography_pairing": "Space Grotesk + Inter Display",
+    "color_palette": [
+      "#FFFFFF",
+      "#F0F2F5",
+      "#0A0A0A",
+      "#0052FF"
+    ],
+    "pro_prompt_system": "Create a vector-based promotional poster layout featuring an integrated, fully scannable QR code asset. Use Recraft SVG generation rules to ensure clean, editable paths with zero node overlap. The composition must preserve a 4-module quiet zone around the QR code, blending high-contrast monochrome data modules with vibrant brand vector overlays without degrading scanner optical recognition.",
+    "is_pro_vault": true
+  },
+  {
     "id": "vault-202612260801-1",
     "date": "2026-12-26",
     "title": "Browser-Ready Transparent PNG Title Generator",
