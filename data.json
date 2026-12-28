@@ -1,5 +1,53 @@
 [
   {
+    "id": "vault-202612280910-1",
+    "date": "2026-12-28",
+    "title": "Anti-Generic Landing Page System",
+    "category": "UI & Layout",
+    "trend_signal": "Generic AI-generated landing pages fail because they rely on predictable symmetrical grids and fake social proof badges. Injecting forced asymmetry, real device frame constraints, and strict single-accent palettes instantly elevates automated code output into elite-tier editorial design.",
+    "typography_pairing": "Syne Bold + Inter Display",
+    "color_palette": [
+      "#0B0F19",
+      "#1E293B",
+      "#6366F1",
+      "#F8FAFC"
+    ],
+    "pro_prompt_system": "Generate a high-conversion SaaS landing page using strict human-artisan design rules. Layout must feature deliberate asymmetrical grid offsets, real interactive product UI frames, and zero fake testimonials or generic floating badge icons. Enforce a stark monochromatic base with a single electric violet (#6366F1) accent color for primary actions. Typography pairs an aggressive experimental display header with a crisp technical sans body.",
+    "is_pro_vault": false
+  },
+  {
+    "id": "vault-202612280910-2",
+    "date": "2026-12-28",
+    "title": "Micro-Interaction Touch Surface Engine",
+    "category": "Motion & 3D",
+    "trend_signal": "Precision touch surfaces require exact ergonomic constraints like 280ms double-tap thresholds and 12px tap slop to prevent accidental triggers. Calibrating brightness and scaling ranges to exact pixel heights creates tactile, hardware-grade digital interactions.",
+    "typography_pairing": "JetBrains Mono + Plus Jakarta Sans",
+    "color_palette": [
+      "#121212",
+      "#2A2A2A",
+      "#00FF66",
+      "#FFFFFF"
+    ],
+    "pro_prompt_system": "Design a high-precision hardware control interface featuring fluid micro-animations. Implement a strict 280ms double-tap timeout, a 12px tap slop forgiveness radius, and a 280px vertical drag travel distance for full-range brightness adjustment. Motion easing must use custom cubic-bezier curves mimicking heavy physical aluminum dials with a zero-latency haptic snap feedback state.",
+    "is_pro_vault": true
+  },
+  {
+    "id": "vault-202612280910-3",
+    "date": "2026-12-28",
+    "title": "AI Agent Permission Receipt Interface",
+    "category": "UI & Layout",
+    "trend_signal": "Autonomous AI agents that ship code and handle workspace keys require radical transparency in their authorization design patterns. A cryptographic permission receipt UI builds immediate user trust by explicitly visualizing security boundaries, live diff states, and token execution limits.",
+    "typography_pairing": "Space Grotesk + Fira Code",
+    "color_palette": [
+      "#090A0F",
+      "#1A1D29",
+      "#00F0FF",
+      "#3B82F6"
+    ],
+    "pro_prompt_system": "Construct an executive authorization dashboard component for an autonomous coding agent. The UI must display a secure cryptographic permission receipt detailing exact file system keys accessed, live staging deployment URLs, and explicit rollback triggers. Visual style utilizes dark-mode cyberpunk glassmorphism, glowing neon cyan indicators, and high-contrast monospace diff logs to ensure absolute clarity of agent operations.",
+    "is_pro_vault": true
+  },
+  {
     "id": "vault-202612270802-1",
     "date": "2026-12-27",
     "title": "Dense Console Accent Hierarchy System",
