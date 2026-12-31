@@ -1,5 +1,53 @@
 [
   {
+    "id": "vault-202612310852-1",
+    "date": "2026-12-31",
+    "title": "Procreate SWATCHES Binary Color Parser System",
+    "category": "Typography & Brand",
+    "trend_signal": "Direct access to native creative software file formats streamlines cross-platform asset sharing. Generating .swatches files programmatically eliminates manual color curation overhead for agency design teams.",
+    "typography_pairing": "JetBrains Mono + Inter",
+    "color_palette": [
+      "#1A1A1A",
+      "#FF3B30",
+      "#34C759",
+      "#007AFF"
+    ],
+    "pro_prompt_system": "Python automation script generator for Procreate .swatches files, parsing custom color arrays into binary plist structures with zero-dependency execution, ensuring precise brand palette delivery across mobile and desktop creative suites.",
+    "is_pro_vault": false
+  },
+  {
+    "id": "vault-202612310852-2",
+    "date": "2026-12-31",
+    "title": "LabVIEW Retro 32x32 Pixel Editor & Connector Spec",
+    "category": "UI & Layout",
+    "trend_signal": "Nostalgic engineering interfaces combined with zero-dependency vanilla JS recreates high-trust developer aesthetics. The 4-2-2-4 connector pane pattern builds immediate familiarity for technical system architects.",
+    "typography_pairing": "Press Start 2P + IBM Plex Mono",
+    "color_palette": [
+      "#D4D0C8",
+      "#808080",
+      "#000080",
+      "#FFFF00"
+    ],
+    "pro_prompt_system": "Build a zero-dependency vanilla JavaScript 32x32 pixel editor featuring a custom 3x5 bitmap font, interactive 4-2-2-4 connector pane, instant PNG export, and automated SubVI Markdown documentation spec generation. Optimize for retro engineering precision and buttery-smooth canvas rendering.",
+    "is_pro_vault": true
+  },
+  {
+    "id": "vault-202612310852-3",
+    "date": "2026-12-31",
+    "title": "Iterative Multi-Edit Image Architecture & Ledger",
+    "category": "AI Prompt Workflow",
+    "trend_signal": "Modern generative pipelines are judged on the 100th edit, not the first impression. Integrating deterministic state ledgers with iterative image models solves consistency decay in multi-version asset production.",
+    "typography_pairing": "Söhne Breit + SF Pro",
+    "color_palette": [
+      "#0B0F19",
+      "#3B82F6",
+      "#10B981",
+      "#F59E0B"
+    ],
+    "pro_prompt_system": "A multi-stage generative image prompt blueprint optimized for Qwen-Image-3.5 pipelines. Enforce strict character, lighting, and composition consistency across 500 iterative outfit and background changes. Incorporate state-ledger metadata tagging to track semantic drift, layer adjustments, and render states across successive editing loops.",
+    "is_pro_vault": true
+  },
+  {
     "id": "vault-202612300853-1",
     "date": "2026-12-30",
     "title": "Retro LabVIEW Canvas & Terminal Design System",
