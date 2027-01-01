@@ -1,5 +1,53 @@
 [
   {
+    "id": "vault-202701010908-1",
+    "date": "2027-01-01",
+    "title": "Accessible Design System Palette 50-950 Scaler",
+    "category": "UI & Layout",
+    "trend_signal": "Standardizing a single brand color into a ten-step 50 to 950 scale ensures seamless dark mode adaptation and robust hover states. Checking contrast against universal color blindness safeguards enterprise UX compliance.",
+    "typography_pairing": "Inter Display + JetBrains Mono",
+    "color_palette": [
+      "#0A0A0A",
+      "#10B981",
+      "#EF4444",
+      "#F59E0B"
+    ],
+    "pro_prompt_system": "Generate a comprehensive CSS color scale from 50 to 950 using one primary brand hue, engineered for strict WCAG AAA compliance and optimal dark-mode elevation contrast. Include precise hex values for subtle background fills, active hover states, and critical system alerts like success green, warning orange, and error red, validated for protanopia and deuteranopia safety.",
+    "is_pro_vault": false
+  },
+  {
+    "id": "vault-202701010908-2",
+    "date": "2027-01-01",
+    "title": "Linear Mobile Scoring UI Over Quadrants",
+    "category": "UI & Layout",
+    "trend_signal": "Traditional Eisenhower matrix quadrants fail on cramped mobile screens due to cognitive overload and cramped touch targets. Replacing them with a vertical two-score rating system combined with a deterministic sorting rule dramatically increases task completion rates.",
+    "typography_pairing": "SF Pro Rounded + SF Mono",
+    "color_palette": [
+      "#121214",
+      "#2A2A2E",
+      "#3B82F6",
+      "#F97316"
+    ],
+    "pro_prompt_system": "Design a high-density, mobile-first task planning interface that discards standard two-axis quadrants in favor of a vertical list architecture. Each item features dual 1-to-5 scoring pills for impact and urgency, sorted via a strict deterministic sorting rule. Ensure single-thumb ergonomics, tactile haptic feedback cues, and minimal visual noise for optimal cognitive performance on compact iOS and Android screens.",
+    "is_pro_vault": true
+  },
+  {
+    "id": "vault-202701010908-3",
+    "date": "2027-01-01",
+    "title": "AI Landing Page De-slopping Pipeline",
+    "category": "AI Prompt Workflow",
+    "trend_signal": "Raw AI-generated landing pages routinely suffer from algorithmic homogeny, unvetted whitespace, and generic typography structures. Passing outputs through a rigorous seven-step de-slopping audit removes synthetic artifacts and elevates conversion performance.",
+    "typography_pairing": "Plus Jakarta Sans + Inter",
+    "color_palette": [
+      "#090D16",
+      "#1E293B",
+      "#6366F1",
+      "#38BDF8"
+    ],
+    "pro_prompt_system": "Act as an elite Creative Director and run a deep architectural audit on this AI-generated landing page layout. Identify and eliminate synthetic design slop, normalize asymmetric padding values, enforce strict strict camelCase naming conventions across all component files, and optimize visual hierarchy for immediate user conversion. Provide an actionable seven-step correction manifest.",
+    "is_pro_vault": true
+  },
+  {
     "id": "vault-202612310852-1",
     "date": "2026-12-31",
     "title": "Procreate SWATCHES Binary Color Parser System",
