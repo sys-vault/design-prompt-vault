@@ -1,5 +1,53 @@
 [
   {
+    "id": "vault-202701020843-1",
+    "date": "2027-01-02",
+    "title": "Print-Safe High-Contrast QR Code System",
+    "category": "UI & Layout",
+    "trend_signal": "Colored and inverted QR codes often break scanner contrast thresholds during high-speed printing runs. This production protocol enforces strict luminosity ratios and error-correction zones to guarantee 99.8% scannability across collateral.",
+    "typography_pairing": "Space Grotesk + Inter",
+    "color_palette": [
+      "#0F172A",
+      "#F8FAFC",
+      "#3B82F6",
+      "#1E293B"
+    ],
+    "pro_prompt_system": "Design a high-contrast functional landing page layout featuring an embedded scannable QR code module. Ensure a minimum 4.5:1 contrast ratio against the background container, high error-correction margins, zero occlusion by graphic overlays, and clean quiet zones for foolproof physical and digital camera scanning.",
+    "is_pro_vault": false
+  },
+  {
+    "id": "vault-202701020843-2",
+    "date": "2027-01-02",
+    "title": "Local-First Mood Board Canvas Layout",
+    "category": "UI & Layout",
+    "trend_signal": "Modern design teams demand zero-latency local-first asset clipping and infinite canvas mapping. This layout framework optimizes spatial reference boards for PDF source sheet generation without cloud bottlenecks.",
+    "typography_pairing": "Syne + JetBrains Mono",
+    "color_palette": [
+      "#18181B",
+      "#FAFAFA",
+      "#A1A1AA",
+      "#27272A"
+    ],
+    "pro_prompt_system": "Generate a sleek, minimalist dark-mode local-first design canvas interface layout featuring floating source asset nodes, PDF clipping tools, and a modular masonry grid. High-end editorial aesthetic, structured bounding boxes, precise alignment guides, and micro-interactions for rapid visual curation.",
+    "is_pro_vault": true
+  },
+  {
+    "id": "vault-202701020843-3",
+    "date": "2027-01-02",
+    "title": "Manga Halftone and Speech Bubble Engine",
+    "category": "Typography & Brand",
+    "trend_signal": "Dynamic comic book geometry requires precise mathematical positioning for speech bubbles and dot-matrix halftone patterns. This procedural layout system standardizes manga panel pacing and legible typography scaling.",
+    "typography_pairing": "Bangers + Comic Neue",
+    "color_palette": [
+      "#000000",
+      "#FFFFFF",
+      "#FF5722",
+      "#FFEB3B"
+    ],
+    "pro_prompt_system": "Create a high-impact graphic design spec sheet for a manga-style sequential art generator, featuring dynamic vector speech bubbles with variable tail vectors, retro CMYK dot-matrix halftone textures, high-contrast black ink lines, and bold editorial lettering compositions.",
+    "is_pro_vault": true
+  },
+  {
     "id": "vault-202701010908-1",
     "date": "2027-01-01",
     "title": "Accessible Design System Palette 50-950 Scaler",

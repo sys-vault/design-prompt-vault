@@ -6,146 +6,146 @@
     <atom:link href="https://sys-vault.github.io/design-prompt-vault/feed.xml" rel="self" type="application/rss+xml" />
     <description>Autonomous daily radar of UI layouts, 60fps motion specs, typography pairings, and AI prompt systems.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 09:08:36 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 08:43:27 +0000</lastBuildDate>
+    <item>
+      <title>[UI &amp; Layout] Print-Safe High-Contrast QR Code System</title>
+      <link>https://sys-vault.github.io/design-prompt-vault/?id=vault-202701020843-1</link>
+      <guid isPermaLink="false">vault-202701020843-1</guid>
+      <pubDate>Sat, 02 Jan 2027 08:43:00 +0000</pubDate>
+      <description>Colored and inverted QR codes often break scanner contrast thresholds during high-speed printing runs. This production protocol enforces strict luminosity ratios and error-correction zones to guarantee 99.8% scannability across collateral. | Fonts: Space Grotesk + Inter | Palette: #0F172A #F8FAFC #3B82F6 #1E293B | Prompt: Design a high-contrast functional landing page layout featuring an embedded scannable QR code module. Ensure a minimum 4.5:1 contrast ratio against the background container, high error-correction margins, zero occlusion by graphic overlays, and clean quiet zones for foolproof physical and digital camera scanning.</description>
+    </item>
+    <item>
+      <title>[UI &amp; Layout] Local-First Mood Board Canvas Layout</title>
+      <link>https://sys-vault.github.io/design-prompt-vault/?id=vault-202701020843-2</link>
+      <guid isPermaLink="false">vault-202701020843-2</guid>
+      <pubDate>Sat, 02 Jan 2027 08:42:00 +0000</pubDate>
+      <description>Modern design teams demand zero-latency local-first asset clipping and infinite canvas mapping. This layout framework optimizes spatial reference boards for PDF source sheet generation without cloud bottlenecks. | Palette: #18181B #FAFAFA #A1A1AA #27272A | Unlock full Typography &amp; Production Prompt Spec in SYS//VAULT ($19).</description>
+    </item>
+    <item>
+      <title>[Typography &amp; Brand] Manga Halftone and Speech Bubble Engine</title>
+      <link>https://sys-vault.github.io/design-prompt-vault/?id=vault-202701020843-3</link>
+      <guid isPermaLink="false">vault-202701020843-3</guid>
+      <pubDate>Sat, 02 Jan 2027 08:41:00 +0000</pubDate>
+      <description>Dynamic comic book geometry requires precise mathematical positioning for speech bubbles and dot-matrix halftone patterns. This procedural layout system standardizes manga panel pacing and legible typography scaling. | Palette: #000000 #FFFFFF #FF5722 #FFEB3B | Unlock full Typography &amp; Production Prompt Spec in SYS//VAULT ($19).</description>
+    </item>
     <item>
       <title>[UI &amp; Layout] Accessible Design System Palette 50-950 Scaler</title>
       <link>https://sys-vault.github.io/design-prompt-vault/?id=vault-202701010908-1</link>
       <guid isPermaLink="false">vault-202701010908-1</guid>
-      <pubDate>Fri, 01 Jan 2027 09:08:00 +0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 09:05:00 +0000</pubDate>
       <description>Standardizing a single brand color into a ten-step 50 to 950 scale ensures seamless dark mode adaptation and robust hover states. Checking contrast against universal color blindness safeguards enterprise UX compliance. | Fonts: Inter Display + JetBrains Mono | Palette: #0A0A0A #10B981 #EF4444 #F59E0B | Prompt: Generate a comprehensive CSS color scale from 50 to 950 using one primary brand hue, engineered for strict WCAG AAA compliance and optimal dark-mode elevation contrast. Include precise hex values for subtle background fills, active hover states, and critical system alerts like success green, warning orange, and error red, validated for protanopia and deuteranopia safety.</description>
     </item>
     <item>
       <title>[UI &amp; Layout] Linear Mobile Scoring UI Over Quadrants</title>
       <link>https://sys-vault.github.io/design-prompt-vault/?id=vault-202701010908-2</link>
       <guid isPermaLink="false">vault-202701010908-2</guid>
-      <pubDate>Fri, 01 Jan 2027 09:07:00 +0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 09:04:00 +0000</pubDate>
       <description>Traditional Eisenhower matrix quadrants fail on cramped mobile screens due to cognitive overload and cramped touch targets. Replacing them with a vertical two-score rating system combined with a deterministic sorting rule dramatically increases task completion rates. | Palette: #121214 #2A2A2E #3B82F6 #F97316 | Unlock full Typography &amp; Production Prompt Spec in SYS//VAULT ($19).</description>
     </item>
     <item>
       <title>[AI Prompt Workflow] AI Landing Page De-slopping Pipeline</title>
       <link>https://sys-vault.github.io/design-prompt-vault/?id=vault-202701010908-3</link>
       <guid isPermaLink="false">vault-202701010908-3</guid>
-      <pubDate>Fri, 01 Jan 2027 09:06:00 +0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 09:03:00 +0000</pubDate>
       <description>Raw AI-generated landing pages routinely suffer from algorithmic homogeny, unvetted whitespace, and generic typography structures. Passing outputs through a rigorous seven-step de-slopping audit removes synthetic artifacts and elevates conversion performance. | Palette: #090D16 #1E293B #6366F1 #38BDF8 | Unlock full Typography &amp; Production Prompt Spec in SYS//VAULT ($19).</description>
     </item>
     <item>
       <title>[Typography &amp; Brand] Procreate SWATCHES Binary Color Parser System</title>
       <link>https://sys-vault.github.io/design-prompt-vault/?id=vault-202612310852-1</link>
       <guid isPermaLink="false">vault-202612310852-1</guid>
-      <pubDate>Thu, 31 Dec 2026 08:49:00 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 08:46:00 +0000</pubDate>
       <description>Direct access to native creative software file formats streamlines cross-platform asset sharing. Generating .swatches files programmatically eliminates manual color curation overhead for agency design teams. | Fonts: JetBrains Mono + Inter | Palette: #1A1A1A #FF3B30 #34C759 #007AFF | Prompt: Python automation script generator for Procreate .swatches files, parsing custom color arrays into binary plist structures with zero-dependency execution, ensuring precise brand palette delivery across mobile and desktop creative suites.</description>
     </item>
     <item>
       <title>[UI &amp; Layout] LabVIEW Retro 32x32 Pixel Editor &amp; Connector Spec</title>
       <link>https://sys-vault.github.io/design-prompt-vault/?id=vault-202612310852-2</link>
       <guid isPermaLink="false">vault-202612310852-2</guid>
-      <pubDate>Thu, 31 Dec 2026 08:48:00 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 08:45:00 +0000</pubDate>
       <description>Nostalgic engineering interfaces combined with zero-dependency vanilla JS recreates high-trust developer aesthetics. The 4-2-2-4 connector pane pattern builds immediate familiarity for technical system architects. | Palette: #D4D0C8 #808080 #000080 #FFFF00 | Unlock full Typography &amp; Production Prompt Spec in SYS//VAULT ($19).</description>
     </item>
     <item>
       <title>[AI Prompt Workflow] Iterative Multi-Edit Image Architecture &amp; Ledger</title>
       <link>https://sys-vault.github.io/design-prompt-vault/?id=vault-202612310852-3</link>
       <guid isPermaLink="false">vault-202612310852-3</guid>
-      <pubDate>Thu, 31 Dec 2026 08:47:00 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 08:44:00 +0000</pubDate>
       <description>Modern generative pipelines are judged on the 100th edit, not the first impression. Integrating deterministic state ledgers with iterative image models solves consistency decay in multi-version asset production. | Palette: #0B0F19 #3B82F6 #10B981 #F59E0B | Unlock full Typography &amp; Production Prompt Spec in SYS//VAULT ($19).</description>
     </item>
     <item>
       <title>[UI &amp; Layout] Retro LabVIEW Canvas &amp; Terminal Design System</title>
       <link>https://sys-vault.github.io/design-prompt-vault/?id=vault-202612300853-1</link>
       <guid isPermaLink="false">vault-202612300853-1</guid>
-      <pubDate>Wed, 30 Dec 2026 08:47:00 +0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 08:44:00 +0000</pubDate>
       <description>Nostalgic engineering interfaces built with zero-dependency vanilla styling provide immediate tactile feedback and high data density. Recreating classic pixel grids and terminal layouts builds deep technical trust with expert users. | Fonts: Press Start 2P + JetBrains Mono | Palette: #000080 #C0C0C0 #FFFFFF #008080 | Prompt: Design a high-density retro engineering canvas using a 32x32 pixel grid aesthetic. Implement a stark color palette of deep navy, industrial gray, and bright terminal white. Include an interactive connector pane, modular sub-block nodes, and crisp bitmap labeling. Optimize for maximum information hierarchy, clarity, and nostalgic technical execution without unnecessary skeuomorphism.</description>
     </item>
     <item>
       <title>[AI Prompt Workflow] Multi-Turn Iteration Engine for Editorial Styling</title>
       <link>https://sys-vault.github.io/design-prompt-vault/?id=vault-202612300853-2</link>
       <guid isPermaLink="false">vault-202612300853-2</guid>
-      <pubDate>Wed, 30 Dec 2026 08:46:00 +0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 08:43:00 +0000</pubDate>
       <description>Most generation workflows break down after the first successful output because models lack structural consistency across edits. Designing prompt architectures focused on the 100th iteration preserves lighting, anatomy, and branding continuity. | Palette: #1A1A1A #F4F1EA #D4AF37 #8C1D40 | Unlock full Typography &amp; Production Prompt Spec in SYS//VAULT ($19).</description>
     </item>
     <item>
       <title>[UI &amp; Layout] Enterprise B2B Trust Matrix &amp; Permission UI</title>
       <link>https://sys-vault.github.io/design-prompt-vault/?id=vault-202612300853-3</link>
       <guid isPermaLink="false">vault-202612300853-3</guid>
-      <pubDate>Wed, 30 Dec 2026 08:45:00 +0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 08:42:00 +0000</pubDate>
       <description>Enterprise admin interfaces succeed by instantly answering permission scopes and approval thresholds rather than hiding them behind nested menus. Clear typographic zoning and status indicators reduce operational anxiety for complex user roles. | Palette: #0F172A #3B82F6 #F8FAFC #64748B | Unlock full Typography &amp; Production Prompt Spec in SYS//VAULT ($19).</description>
     </item>
     <item>
       <title>[UI &amp; Layout] Anti-Generic Landing Page System</title>
       <link>https://sys-vault.github.io/design-prompt-vault/?id=vault-202612280910-1</link>
       <guid isPermaLink="false">vault-202612280910-1</guid>
-      <pubDate>Mon, 28 Dec 2026 09:01:00 +0000</pubDate>
+      <pubDate>Mon, 28 Dec 2026 08:58:00 +0000</pubDate>
       <description>Generic AI-generated landing pages fail because they rely on predictable symmetrical grids and fake social proof badges. Injecting forced asymmetry, real device frame constraints, and strict single-accent palettes instantly elevates automated code output into elite-tier editorial design. | Fonts: Syne Bold + Inter Display | Palette: #0B0F19 #1E293B #6366F1 #F8FAFC | Prompt: Generate a high-conversion SaaS landing page using strict human-artisan design rules. Layout must feature deliberate asymmetrical grid offsets, real interactive product UI frames, and zero fake testimonials or generic floating badge icons. Enforce a stark monochromatic base with a single electric violet (#6366F1) accent color for primary actions. Typography pairs an aggressive experimental display header with a crisp technical sans body.</description>
     </item>
     <item>
       <title>[Motion &amp; 3D] Micro-Interaction Touch Surface Engine</title>
       <link>https://sys-vault.github.io/design-prompt-vault/?id=vault-202612280910-2</link>
       <guid isPermaLink="false">vault-202612280910-2</guid>
-      <pubDate>Mon, 28 Dec 2026 09:00:00 +0000</pubDate>
+      <pubDate>Mon, 28 Dec 2026 08:57:00 +0000</pubDate>
       <description>Precision touch surfaces require exact ergonomic constraints like 280ms double-tap thresholds and 12px tap slop to prevent accidental triggers. Calibrating brightness and scaling ranges to exact pixel heights creates tactile, hardware-grade digital interactions. | Palette: #121212 #2A2A2A #00FF66 #FFFFFF | Unlock full Typography &amp; Production Prompt Spec in SYS//VAULT ($19).</description>
     </item>
     <item>
       <title>[UI &amp; Layout] AI Agent Permission Receipt Interface</title>
       <link>https://sys-vault.github.io/design-prompt-vault/?id=vault-202612280910-3</link>
       <guid isPermaLink="false">vault-202612280910-3</guid>
-      <pubDate>Mon, 28 Dec 2026 08:59:00 +0000</pubDate>
+      <pubDate>Mon, 28 Dec 2026 08:56:00 +0000</pubDate>
       <description>Autonomous AI agents that ship code and handle workspace keys require radical transparency in their authorization design patterns. A cryptographic permission receipt UI builds immediate user trust by explicitly visualizing security boundaries, live diff states, and token execution limits. | Palette: #090A0F #1A1D29 #00F0FF #3B82F6 | Unlock full Typography &amp; Production Prompt Spec in SYS//VAULT ($19).</description>
     </item>
     <item>
       <title>[UI &amp; Layout] Dense Console Accent Hierarchy System</title>
       <link>https://sys-vault.github.io/design-prompt-vault/?id=vault-202612270802-1</link>
       <guid isPermaLink="false">vault-202612270802-1</guid>
-      <pubDate>Sun, 27 Dec 2026 07:50:00 +0000</pubDate>
+      <pubDate>Sun, 27 Dec 2026 07:47:00 +0000</pubDate>
       <description>Dense financial reconciliation interfaces fail when every error state competes for attention. Using a single, highly saturated accent colour against a muted, high-contrast monochrome console directs the eye instantly to critical actionable items. | Fonts: JetBrains Mono + Inter | Palette: #0F1117 #1E2330 #8B949E #FF3B30 | Prompt: Design a high-density financial reconciliation dashboard UI utilizing a strict dark charcoal interface foundation. Implement a single neon-coral accent colour strictly for unverified state discrepancies and critical mismatches. Maintain WCAG AAA contrast compliance across all tabular row items, ensuring maximum legibility for dense numbers and transaction IDs in modern enterprise fintech applications.</description>
     </item>
     <item>
       <title>[Typography &amp; Brand] Algorithmic Glyphs &amp; Stroke Engine Prompt</title>
       <link>https://sys-vault.github.io/design-prompt-vault/?id=vault-202612270802-2</link>
       <guid isPermaLink="false">vault-202612270802-2</guid>
-      <pubDate>Sun, 27 Dec 2026 07:49:00 +0000</pubDate>
+      <pubDate>Sun, 27 Dec 2026 07:46:00 +0000</pubDate>
       <description>Handwriting-style variable fonts generated via procedural stroke engines bridge the gap between mechanical digital type and human warmth. Maintaining consistent baseline rhythm while varying stroke pressure prevents AI-assisted typography from looking repetitive. | Palette: #F7F4EF #E2DDD5 #2B2B2B #C25E38 | Unlock full Typography &amp; Production Prompt Spec in SYS//VAULT ($19).</description>
     </item>
     <item>
       <title>[AI Prompt Workflow] Scan-Optimized Branded QR Vector System</title>
       <link>https://sys-vault.github.io/design-prompt-vault/?id=vault-202612270802-3</link>
       <guid isPermaLink="false">vault-202612270802-3</guid>
-      <pubDate>Sun, 27 Dec 2026 07:48:00 +0000</pubDate>
+      <pubDate>Sun, 27 Dec 2026 07:45:00 +0000</pubDate>
       <description>Stylized QR codes frequently fail field scans because artistic embedding compromises the quiet zone and finder pattern integrity. Enforcing strict geometric boundaries around data modules while maintaining aesthetic brand integration guarantees 100% scan reliability across all mobile devices. | Palette: #FFFFFF #F0F2F5 #0A0A0A #0052FF | Unlock full Typography &amp; Production Prompt Spec in SYS//VAULT ($19).</description>
     </item>
     <item>
       <title>[Typography &amp; Brand] Browser-Ready Transparent PNG Title Generator</title>
       <link>https://sys-vault.github.io/design-prompt-vault/?id=vault-202612260801-1</link>
       <guid isPermaLink="false">vault-202612260801-1</guid>
-      <pubDate>Sat, 26 Dec 2026 07:46:00 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 07:43:00 +0000</pubDate>
       <description>Testing commercial fonts directly in the browser bypasses legacy desktop installation fatigue, speeding up rapid layout iteration for editorial covers. Exporting multi-resolution transparent titles ensures crisp vector-grade asset placement across varying modern display viewports. | Fonts: Syne Bold + Space Grotesk Regular | Palette: #0B0F19 #3B82F6 #F3F4F6 #10B981 | Prompt: Render an ultra-clean, typographic title lockup on a transparent alpha background. Display font Syne Bold, tracking set tight at -0.04em, featuring subtle clean edge extrusion with neutral ambient occlusion shadows. High-resolution export asset ready for high-PPI overlay layout compositing, minimalist aesthetic, 8k resolution, cinematic render pass.</description>
     </item>
     <item>
       <title>[UI &amp; Layout] AI Agent Identity &amp; Cryptographic Badge Mesh</title>
       <link>https://sys-vault.github.io/design-prompt-vault/?id=vault-202612260801-2</link>
       <guid isPermaLink="false">vault-202612260801-2</guid>
-      <pubDate>Sat, 26 Dec 2026 07:45:00 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 07:42:00 +0000</pubDate>
       <description>As synthetic entities generate authenticated credentials, UI design systems must visually communicate proof of permission and algorithmic origin. Wireframe officer nodes dissolving into pixel matrices create an immediate psychological cue for digital authorization states. | Palette: #020617 #06B6D4 #6366F1 #94A3B8 | Unlock full Typography &amp; Production Prompt Spec in SYS//VAULT ($19).</description>
-    </item>
-    <item>
-      <title>[AI Prompt Workflow] DESIGN.md Multi-Session UI Consistency Engine</title>
-      <link>https://sys-vault.github.io/design-prompt-vault/?id=vault-202612260801-3</link>
-      <guid isPermaLink="false">vault-202612260801-3</guid>
-      <pubDate>Sat, 26 Dec 2026 07:44:00 +0000</pubDate>
-      <description>Relying on transient AI chat sessions causes design drift, breaking token bindings and spacing rhythms between builds. Enforcing a persistent root-level DESIGN.md specification ensures autonomous coding agents maintain strict multi-screen layout parity. | Palette: #18181B #27272A #FAFAFA #EF4444 | Unlock full Typography &amp; Production Prompt Spec in SYS//VAULT ($19).</description>
-    </item>
-    <item>
-      <title>[AI Prompt Workflow] Design.md Agent Consistency Protocol</title>
-      <link>https://sys-vault.github.io/design-prompt-vault/?id=vault-202612250826-1</link>
-      <guid isPermaLink="false">vault-202612250826-1</guid>
-      <pubDate>Fri, 25 Dec 2026 08:08:00 +0000</pubDate>
-      <description>Coding agents frequently break screen-to-screen visual continuity across fresh sessions due to missing state instructions. Maintaining a strict DESIGN.md file eliminates design drift and saves hundreds of hours in manual QA. | Fonts: Geist Sans + JetBrains Mono | Palette: #0A0A0A #EDEDED #3B82F6 #10B981 | Prompt: Act as an elite frontend design architect. Read the existing DESIGN.md layout tokens before generating any new UI component. Ensure all spacing, typography scales, and border radii strictly inherit from the master design system specification to prevent cross-session visual drift.</description>
-    </item>
-    <item>
-      <title>[Motion &amp; 3D] Wireframe Identity &amp; Access Shield Motion</title>
-      <link>https://sys-vault.github.io/design-prompt-vault/?id=vault-202612250826-2</link>
-      <guid isPermaLink="false">vault-202612250826-2</guid>
-      <pubDate>Fri, 25 Dec 2026 08:07:00 +0000</pubDate>
-      <description>As AI-generated entities and automated user agents proliferate, products must visually communicate permissioned access and cryptographic proof. This wireframe dissolve effect builds immediate trust by visualizing digital identity verification. | Palette: #030712 #1E293B #38BDF8 #F43F5E | Unlock full Typography &amp; Production Prompt Spec in SYS//VAULT ($19).</description>
     </item>
   </channel>
 </rss>
